@@ -1,97 +1,96 @@
 /**
- * Google Apps Script for Zapach International
- * 
- * SETUP INSTRUCTIONS:
- * 1. Open your Google Sheet
- * 2. Go to Extensions > Apps Script
- * 3. Delete any existing code and paste this entire script
- * 4. Save the project (name it "Zapach Inquiry Handler")
- * 5. Click Deploy > New deployment
- * 6. Select type: Web app
- * 7. Execute as: Me
- * 8. Who has access: Anyone
- * 9. Click Deploy and copy the Web app URL
- * 10. Paste the URL in your .env file as GOOGLE_APPS_SCRIPT_URL
- * 
- * SHEET REQUIREMENT:
- * Create a sheet named "Inquiries" with these headers in Row 1:
- * Category | Product Name | Quantity | Scale | Email | Phone | Additional Details | Submitted At | Status
+ * Google Apps Script for Zapach International: stores website enquiries in the Google Sheet.
+ *
+ * SETUP / UPDATE:
+ * 1. Open the Google Sheet that holds the product tabs.
+ * 2. Extensions > Apps Script. Replace all existing code with this file and Save.
+ * 3. Deploy > Manage deployments > (edit the existing deployment) > Version: New version > Deploy.
+ *    For a first-time setup: Deploy > New deployment > Web app,
+ *    Execute as: Me, Who has access: Anyone. Copy the Web app URL.
+ * 4. Put the URL in wrangler.jsonc as GOOGLE_APPS_SCRIPT_URL and redeploy the website.
+ *
+ * Enquiries are written to a tab named "Leads" (created automatically).
  */
 
-// Handle POST requests
+const LEADS_SHEET = 'Leads'
+const HEADERS = [
+  'Received (IST)',
+  'Reference',
+  'Request Type',
+  'Name',
+  'Company',
+  'Country',
+  'Email',
+  'Phone',
+  'Category',
+  'Product',
+  'Quantity',
+  'Unit',
+  'Application',
+  'Message',
+  'Source',
+  'Status',
+]
+
 function doPost(e) {
-    try {
-        const data = JSON.parse(e.postData.contents);
-
-        if (data.action === 'addInquiry') {
-            return addInquiry(data.data);
-        }
-
-        return ContentService.createTextOutput(JSON.stringify({
-            success: false,
-            error: 'Unknown action'
-        })).setMimeType(ContentService.MimeType.JSON);
-
-    } catch (error) {
-        return ContentService.createTextOutput(JSON.stringify({
-            success: false,
-            error: error.toString()
-        })).setMimeType(ContentService.MimeType.JSON);
+  try {
+    const payload = JSON.parse(e.postData.contents)
+    // 'addLead' is used by the current website; the older actions are still accepted.
+    if (payload.action === 'addLead' || payload.action === 'addInquiry' || payload.action === 'addComplaint') {
+      addLead(payload.data || {})
+      return json({ success: true })
     }
+    return json({ success: false, error: 'Unknown action' })
+  } catch (error) {
+    return json({ success: false, error: String(error) })
+  }
 }
 
-// Handle GET requests (for testing)
-function doGet(e) {
-    return ContentService.createTextOutput(JSON.stringify({
-        status: 'ok',
-        message: 'Zapach Inquiry Handler is running'
-    })).setMimeType(ContentService.MimeType.JSON);
+function doGet() {
+  return json({ status: 'ok', message: 'Zapach enquiry handler is running' })
 }
 
-// Add inquiry to the Inquiries sheet
-function addInquiry(inquiry) {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
-    let sheet = ss.getSheetByName('Inquiries');
+function addLead(d) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet()
+  let sheet = ss.getSheetByName(LEADS_SHEET)
+  if (!sheet) {
+    sheet = ss.insertSheet(LEADS_SHEET)
+    sheet
+      .getRange(1, 1, 1, HEADERS.length)
+      .setValues([HEADERS])
+      .setFontWeight('bold')
+      .setBackground('#0c2e22')
+      .setFontColor('#ffffff')
+    sheet.setFrozenRows(1)
+  }
 
-    // Create Inquiries sheet if it doesn't exist
-    if (!sheet) {
-        sheet = ss.insertSheet('Inquiries');
-        // Add headers
-        sheet.getRange('A1:I1').setValues([[
-            'Category',
-            'Product Name',
-            'Quantity',
-            'Scale',
-            'Email',
-            'Phone',
-            'Additional Details',
-            'Submitted At',
-            'Status'
-        ]]);
-        // Format headers
-        sheet.getRange('A1:I1').setFontWeight('bold').setBackground('#059669').setFontColor('white');
-        sheet.setFrozenRows(1);
-    }
+  const received = d.submittedAt ? new Date(d.submittedAt) : new Date()
+  // Prefix values starting with = + - @ so they are never treated as formulas
+  const safe = (v) => {
+    const s = v === undefined || v === null ? '' : String(v)
+    return /^[=+\-@]/.test(s) ? "'" + s : s
+  }
 
-    // Format the date for local timezone
-    const submittedDate = new Date(inquiry.submittedAt);
-    const formattedDate = Utilities.formatDate(submittedDate, 'Asia/Kolkata', 'yyyy-MM-dd HH:mm:ss');
+  sheet.appendRow([
+    Utilities.formatDate(received, 'Asia/Kolkata', 'yyyy-MM-dd HH:mm'),
+    safe(d.reference),
+    safe(d.kind || (d.fullName && d.message && !d.productName ? 'Feedback' : 'Enquiry')),
+    safe(d.fullName),
+    safe(d.company),
+    safe(d.country),
+    safe(d.email),
+    safe(d.phone),
+    safe(d.category),
+    safe(d.product || d.productName),
+    safe(d.quantity),
+    safe(d.unit || d.scale),
+    safe(d.application),
+    safe(d.message || d.additionalDetails),
+    safe(d.source),
+    'New',
+  ])
+}
 
-    // Append the inquiry
-    sheet.appendRow([
-        inquiry.category,
-        inquiry.productName,
-        inquiry.quantity,
-        inquiry.scale,
-        inquiry.email,
-        inquiry.phone,
-        inquiry.additionalDetails || '',
-        formattedDate,
-        'New'
-    ]);
-
-    return ContentService.createTextOutput(JSON.stringify({
-        success: true,
-        message: 'Inquiry added successfully'
-    })).setMimeType(ContentService.MimeType.JSON);
+function json(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON)
 }

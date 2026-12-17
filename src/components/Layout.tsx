@@ -1,34 +1,24 @@
 import Header from './Header'
 import Footer from './Footer'
 import Chatbot from './Chatbot'
-import { motion, AnimatePresence } from 'framer-motion'
-import { useRouter } from 'next/router'
+import EnquiryBar from './EnquiryBar'
 
-interface LayoutProps {
-    children: React.ReactNode
-}
-
-export default function Layout({ children }: LayoutProps) {
-    const router = useRouter()
-
-    return (
-        <div className="flex flex-col min-h-screen">
-            <Header />
-            <main className="flex-grow">
-                <AnimatePresence mode="wait">
-                    <motion.div
-                        key={router.pathname}
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -10 }}
-                        transition={{ duration: 0.3, ease: 'easeOut' }}
-                    >
-                        {children}
-                    </motion.div>
-                </AnimatePresence>
-            </main>
-            <Footer />
-            <Chatbot />
-        </div>
-    )
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="flex min-h-screen flex-col">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-sm"
+      >
+        Skip to content
+      </a>
+      <Header />
+      <main id="main" className="flex-grow">
+        {children}
+      </main>
+      <Footer />
+      <EnquiryBar />
+      <Chatbot />
+    </div>
+  )
 }

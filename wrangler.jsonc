@@ -1,0 +1,36 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "zapachinternational",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "zapachinternational"
+		}
+	],
+	// Free test URL: https://zapachinternational.<your-subdomain>.workers.dev
+	"workers_dev": true,
+	"preview_urls": false,
+	// Serve the site on the real domain (domain must be active in Cloudflare first)
+	"routes": [
+		{ "pattern": "zapachinternational.com", "custom_domain": true },
+		{ "pattern": "www.zapachinternational.com", "custom_domain": true }
+	],
+	// Non-secret settings. Secrets (GROQ_API_KEY, BREVO_API_KEY) are set with:
+	//   npx wrangler secret put GROQ_API_KEY
+	"vars": {
+		// Address emails are sent FROM (domain must be verified in Brevo)
+		"COMPANY_EMAIL": "info@zapachinternational.com",
+		// Inbox that receives every website enquiry
+		"NOTIFY_EMAIL": "zapachinternational@yahoo.com",
+		"GOOGLE_SHEET_ID": "",
+		"GOOGLE_APPS_SCRIPT_URL": ""
+	},
+	"observability": { "enabled": true }
+}

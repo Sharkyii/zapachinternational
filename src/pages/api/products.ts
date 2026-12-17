@@ -1,33 +1,16 @@
-import { NextApiRequest, NextApiResponse } from 'next';
-import { fetchProductsFromSheet } from '../../utils/googleSheets';
-import { CATEGORY_SHEET_MAP, CategorySlug, Product } from '../../types';
+import type { NextApiRequest, NextApiResponse } from 'next'
+import { fetchCategoryProducts } from '../../utils/googleSheets'
+import { getCategory } from '../../config/categories'
 
-export default async function handler(
-    req: NextApiRequest,
-    res: NextApiResponse<Product[] | { error: string }>
-) {
-    if (req.method !== 'GET') {
-        return res.status(405).json({ error: 'Method not allowed' });
-    }
+export default async function handler(req: NextApiRequest, res: NextApiResponse) {
+  if (req.method !== 'GET') {
+    res.setHeader('Allow', 'GET')
+    return res.status(405).json({ error: 'Method not allowed' })
+  }
+  const category = typeof req.query.category === 'string' ? getCategory(req.query.category) : undefined
+  if (!category) return res.status(400).json({ error: 'Valid category parameter is required' })
 
-    const { category } = req.query;
-
-    if (!category || typeof category !== 'string') {
-        return res.status(400).json({ error: 'Category parameter is required' });
-    }
-
-    const categorySlug = category as CategorySlug;
-    const sheetName = CATEGORY_SHEET_MAP[categorySlug];
-
-    if (!sheetName) {
-        return res.status(400).json({ error: 'Invalid category' });
-    }
-
-    try {
-        const products = await fetchProductsFromSheet(sheetName);
-        res.status(200).json(products);
-    } catch (error) {
-        console.error('Error fetching products:', error);
-        res.status(500).json({ error: 'Failed to fetch products' });
-    }
+  const products = await fetchCategoryProducts(category)
+  res.setHeader('Cache-Control', 'public, max-age=300')
+  return res.status(200).json(products)
 }

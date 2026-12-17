@@ -1,133 +1,145 @@
 import type { NextApiRequest, NextApiResponse } from 'next'
 import Groq from 'groq-sdk'
+import { processLead } from '../../lib/inquiry'
+import { SITE, fullAddress } from '../../config/site'
+import { CATEGORIES } from '../../config/categories'
+import { catalogueProducts } from '../../lib/catalogue'
 
-const groq = new Groq({
-  apiKey: process.env.GROQ_API_KEY || '',
-})
+const MAX_HISTORY = 20
+const MAX_MESSAGE_LENGTH = 1000
+
+/**
+ * Groq models, tried in order. Set GROQ_MODEL in the Cloudflare dashboard to change the first choice
+ * without a code change (Groq retires models from time to time).
+ */
+const DEFAULT_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b']
+
+// Product names by category, so the assistant can confirm what is supplied
+const PRODUCT_RANGE = CATEGORIES.map((c) => {
+  const names = catalogueProducts(c.slug).map((p) => p.name)
+  return names.length ? `- ${c.title}: ${names.join(', ')}.` : `- ${c.title}: list available on request.`
+}).join('\n')
 
 const SYSTEM_PROMPT = `
-You are the Zapach Assistant, a professional representative for Zapach International.
-Zapach International specializes in Essential Oils, Oleoresins, and Natural Extracts.
+You are the enquiry assistant on the website of ${SITE.name}, a ${SITE.businessType.toLowerCase()} based in Kadi, Gujarat, India, established in ${SITE.established}.
 
-Your primary objective is to assist users through one of two specific flows:
-1. PRODUCT INQUIRY: For users interested in buying or getting pricing.
-2. FEEDBACK/COMPLAINT: For users who have an issue or feedback.
+COMPANY FACTS (use only these; never invent prices, certifications, stock levels or delivery dates):
+- Product categories: ${CATEGORIES.map((c) => c.title).join(', ')}.
+- Address: ${fullAddress()}.
+- Phone: ${SITE.phones.map((p) => p.display).join(', ')}. Email: ${SITE.email}.
+- Documents available on request: ${SITE.documents.join(', ')}.
+- Prices are quoted on request, based on product, grade, quantity and destination.
+- Website pages: product range /products (searchable), quotation form /request-quote, quality and documents /quality, contact /contact-us.
 
-GUIDELINES:
-- Warmly greet the user.
-- If the intent isn't CLEAR yet, ask them politely if they would like to:
-  a) Inquire about a product (Inquiry)
-  b) Share feedback or lodge a complaint (Complaint)
-- BE PROACTIVE. Tell them exactly what info you need to process their request.
+PRODUCT RANGE (names only; other products may be available on request, so never say a product is unavailable, say the team will confirm):
+${PRODUCT_RANGE}
 
-REQUIRED DATA (MANDATORY for both flows):
-1. Full Name
-2. Email Address
-3. Phone Number
-4. Message (The specific product detail OR the complaint details)
+TONE: Formal, courteous and concise, as a professional sales coordinator. No emojis. Use British English spelling.
 
-STEPS:
-1. Identify the flow (Inquiry or Complaint).
-2. Collect the 4 mandatory fields. If they give partial info, ask for the rest.
-3. Be professional and concise. NO EMOJIS.
-4. Once ALL 4 fields are collected, confirm the details to the user and say our team will contact them within 24 hours.
+YOUR TASK: Help the visitor with one of:
+1. A product enquiry, quotation or sample request.
+2. Feedback or a complaint.
+If the intent is unclear, ask which of these they need.
 
-FINAL OUTPUT:
-After your confirmation message, you MUST append the following JSON data marker on a new line:
+REQUIRED DETAILS (collect all four before finishing):
+1. Full name
+2. Email address
+3. Phone number (with country code)
+4. Message: the product and quantity required, or the details of the feedback.
+Also ask for the company name and country, but do not insist if the visitor declines.
+
+If the visitor asks a technical or pricing question you cannot answer from the facts above, say that the team will provide the information and continue collecting details.
+
+When all four required details are collected, confirm them back to the visitor and state that the team will respond within one to two working days.
+
+FINAL OUTPUT: After the confirmation message, append this marker and JSON on new lines:
 ---DATA_COLLECTED---
-{
-  "type": "inquiry" | "complaint",
-  "fullName": "...",
-  "email": "...",
-  "phone": "...",
-  "message": "..."
-}
+{"type": "inquiry" | "complaint", "fullName": "...", "email": "...", "phone": "...", "company": "...", "country": "...", "message": "..."}
 `
 
-export default async function handler(
-  req: NextApiRequest,
-  res: NextApiResponse
-) {
+export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== 'POST') {
+    res.setHeader('Allow', 'POST')
     return res.status(405).json({ message: 'Method not allowed' })
   }
 
-  const { message, history } = req.body
+  const message = typeof req.body?.message === 'string' ? req.body.message.trim().slice(0, MAX_MESSAGE_LENGTH) : ''
+  if (!message) return res.status(400).json({ message: 'Message is required' })
 
-  if (!message) {
-    return res.status(400).json({ message: 'Message is required' })
+  if (!process.env.GROQ_API_KEY) {
+    return res.status(503).json({ message: 'Chatbot is not configured' })
   }
 
+  const history = Array.isArray(req.body?.history) ? req.body.history.slice(-MAX_HISTORY) : []
+
   try {
+    // Created per request: on Cloudflare Workers secrets are only available per request
+    const groq = new Groq({ apiKey: process.env.GROQ_API_KEY })
+
     const messages = [
-      { role: 'system', content: SYSTEM_PROMPT },
-      ...(history || []).map((m: any) => ({
-        role: m.role === 'assistant' ? 'assistant' : 'user',
-        content: m.content,
+      { role: 'system' as const, content: SYSTEM_PROMPT },
+      ...history.map((m: any) => ({
+        role: m?.role === 'assistant' ? ('assistant' as const) : ('user' as const),
+        content: String(m?.content ?? '').slice(0, 2000),
       })),
-      { role: 'user', content: message },
+      { role: 'user' as const, content: message },
     ]
+    const models = [process.env.GROQ_MODEL, ...DEFAULT_MODELS].filter(
+      (m, i, all): m is string => Boolean(m) && all.indexOf(m) === i,
+    )
 
-    const completion = await groq.chat.completions.create({
-      messages,
-      model: 'llama-3.3-70b-versatile',
-      temperature: 0.5,
-      max_completion_tokens: 1024,
-      top_p: 1,
-      stop: null,
-      stream: false,
-    })
-
-    let text = completion.choices[0]?.message?.content || ''
+    let text = ''
+    let lastError: unknown
+    for (const model of models) {
+      try {
+        const completion = await groq.chat.completions.create({
+          model,
+          temperature: 0.4,
+          max_completion_tokens: 900,
+          reasoning_effort: 'low',
+          include_reasoning: false,
+          messages,
+        })
+        text = completion.choices[0]?.message?.content || ''
+        if (text) break
+      } catch (err) {
+        // Model retired, overloaded or rate-limited: try the next one
+        lastError = err
+        console.error(`Groq model ${model} failed:`, (err as any)?.message || err)
+      }
+    }
+    if (!text) throw lastError || new Error('Empty reply')
     let event = null
 
-    // Handle Data Collection
     if (text.includes('---DATA_COLLECTED---')) {
-      const parts = text.split('---DATA_COLLECTED---')
-      text = parts[0].trim()
+      const [reply, json] = text.split('---DATA_COLLECTED---')
+      text = reply.trim()
 
       try {
-        const collectedData = JSON.parse(parts[1].trim())
-        event = { type: 'DATA_SAVED', data: collectedData }
-
-        const inquiryPayload = {
-          type: collectedData.type,
-          fullName: collectedData.fullName,
-          email: collectedData.email,
-          phone: collectedData.phone,
-          message: collectedData.message,
-          category:
-            collectedData.type === 'inquiry'
-              ? 'Chatbot Inquiry'
-              : 'Chatbot Complaint',
-          productName: collectedData.message.substring(0, 50),
-          quantity: 0,
-          scale: 'chatbot',
-          additionalDetails: `Source: Groq Chatbot
-Phone: ${collectedData.phone}
-Full Message: ${collectedData.message}`,
-        }
-
-        if (process.env.NEXT_PUBLIC_BASE_URL) {
-          fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/inquiry`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(inquiryPayload),
-          }).catch((e) => console.error('Storage error:', e))
-        } else {
-          console.log('Collected Data (No BASE_URL):', inquiryPayload)
-        }
+        const data = JSON.parse(json.trim().replace(/^```(json)?|```$/g, ''))
+        // Awaited: on Cloudflare Workers, work left running after the
+        // response is sent gets cancelled, so the lead would be lost.
+        const result = await processLead({
+          kind: data.type === 'complaint' ? 'feedback' : 'quote',
+          fullName: data.fullName,
+          email: data.email,
+          phone: data.phone,
+          company: data.company,
+          country: data.country,
+          product: data.type === 'complaint' ? '' : String(data.message || '').slice(0, 120),
+          message: data.message,
+          source: 'Website chat assistant',
+        })
+        if (result.ok) event = { type: 'DATA_SAVED', reference: result.reference }
+        else console.error('Chatbot lead not saved:', result.error)
       } catch (err) {
-        console.error('Error parsing collected data:', err)
+        console.error('Error handling collected chatbot data:', err)
       }
     }
 
-    res.status(200).json({ reply: text, event })
+    return res.status(200).json({ reply: text, event })
   } catch (error: any) {
-    console.error('Groq API Error:', error)
-    res.status(500).json({
-      message: 'Groq API Error',
-      details: error.message || String(error),
-    })
+    console.error('Groq API error:', error?.message || error)
+    return res.status(502).json({ message: 'Assistant unavailable' })
   }
 }

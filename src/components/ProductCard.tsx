@@ -1,146 +1,85 @@
-import { Product } from '../types'
+import Link from 'next/link'
 import { useState } from 'react'
+import { Product } from '../types'
+import { CategoryInfo } from '@/config/categories'
+import { SITE } from '@/config/site'
+import CategoryVisual from './CategoryVisual'
 
-interface ProductCardProps {
-    product: Product
-    onInquiry: (product: Product) => void
-}
+export const formatPrice = (p: Product) =>
+  SITE.showPrices && p.price > 0
+    ? `${p.currency === 'INR' ? '₹' : p.currency + ' '}${p.price.toLocaleString('en-IN')} / ${p.unit}`
+    : 'Price on request'
 
-export default function ProductCard({ product, onInquiry }: ProductCardProps) {
-    const [imageLoaded, setImageLoaded] = useState(false)
-    const [imageError, setImageError] = useState(false)
+export default function ProductCard({ product, category }: { product: Product; category: CategoryInfo }) {
+  const [imageFailed, setImageFailed] = useState(false)
+  const href = `/categories/${category.slug}/${product.slug}`
+  const hasImage = Boolean(product.imageUrl) && !imageFailed
 
-    return (
-        <div className="
-            group
-            min-h-[42vh]
-            rounded-3xl
-            overflow-hidden
-            bg-white/10
-            backdrop-blur-xl
-            border border-white/20
-            shadow-xl
-            hover:shadow-2xl
-            transition-all duration-500
-            flex flex-col
-        ">
-            {/* Image Section */}
-            <div className="relative h-64 overflow-hidden">
-                {!imageError && product.imageUrl ? (
-                    <>
-                        {!imageLoaded && (
-                            <div className="absolute inset-0 flex items-center justify-center">
-                                <div className="w-10 h-10 border-2 border-emerald-400/40 border-t-emerald-500 rounded-full animate-spin" />
-                            </div>
-                        )}
-                        <img
-                            src={product.imageUrl}
-                            alt={product.name}
-                            className={`w-full h-full object-cover transition-all duration-700 group-hover:scale-110 ${imageLoaded ? 'opacity-100' : 'opacity-0'
-                                }`}
-                            onLoad={() => setImageLoaded(true)}
-                            onError={() => setImageError(true)}
-                        />
-                    </>
-                ) : (
-                    <div className="w-full h-full flex items-center justify-center bg-white/20 backdrop-blur-md">
-                        <span className="text-sm text-gray-300 tracking-wide">
-                            Image unavailable
-                        </span>
-                    </div>
-                )}
+  const specs = [
+    ['CAS No.', product.casNo],
+    ['Purity', product.purity],
+    ['Shelf life', product.shelfLife],
+  ].filter(([, v]) => v)
 
-                {/* Glass overlay */}
-                <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+  return (
+    <article className="card group flex flex-col overflow-hidden transition-shadow hover:shadow-[0_8px_30px_rgba(29,26,23,0.08)]">
+      <Link href={href} className="relative block aspect-[4/3] overflow-hidden bg-brand-50" tabIndex={-1} aria-hidden>
+        {hasImage ? (
+          <img
+            src={product.imageUrl}
+            alt=""
+            loading="lazy"
+            onError={() => setImageFailed(true)}
+            className="img-zoom h-full w-full object-cover"
+          />
+        ) : (
+          <CategoryVisual slug={category.slug} hideLabel tile />
+        )}
+        <span
+          className={`absolute left-3 top-3 rounded-sm px-2 py-1 text-[11px] font-semibold uppercase tracking-wider ${
+            product.available ? 'bg-white/95 text-brand-800' : 'bg-ink/80 text-white'
+          }`}
+        >
+          {product.available ? 'Available' : 'Currently unavailable'}
+        </span>
+      </Link>
 
-                {/* Safe badge */}
-                {product.safeToUse && (
-                    <div className="absolute top-4 left-4">
-                        <span className="px-3 py-1 text-xs font-semibold rounded-full bg-white/30 backdrop-blur-md text-white border border-white/30">
-                            Safe to Use
-                        </span>
-                    </div>
-                )}
+      <div className="flex flex-1 flex-col p-5">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass-700">
+          {product.productType || category.title}
+        </p>
+        <h3 className="mt-2 text-xl">
+          <Link href={href} className="hover:text-brand-700">
+            {product.name}
+          </Link>
+        </h3>
+        {product.botanicalName && <p className="mt-1 text-sm italic text-ink-muted">{product.botanicalName}</p>}
 
-                {/* Availability */}
-                <div className="absolute top-4 right-4">
-                    <span
-                        className={`px-3 py-1 text-xs font-semibold rounded-full backdrop-blur-md border ${product.available
-                                ? 'bg-emerald-500/30 text-white border-emerald-400/40'
-                                : 'bg-black/40 text-gray-300 border-white/20'
-                            }`}
-                    >
-                        {product.available ? 'In Stock' : 'Out of Stock'}
-                    </span>
-                </div>
+        {specs.length > 0 && (
+          <dl className="mt-4 grid grid-cols-3 gap-3 border-y border-line py-3 text-xs">
+            {specs.map(([label, value]) => (
+              <div key={label}>
+                <dt className="text-ink-muted">{label}</dt>
+                <dd className="mt-0.5 font-medium text-ink">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
 
-                {/* Product Type */}
-                <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    <span className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-white/40 backdrop-blur-md text-gray-900">
-                        {product.productType}
-                    </span>
-                </div>
-            </div>
+        <p className="mt-4 text-sm font-semibold text-brand-800">{formatPrice(product)}</p>
 
-            {/* Content */}
-            <div className="flex flex-col flex-1 p-6 bg-white/70 backdrop-blur-xl">
-                <h3 className="text-lg font-semibold text-gray-900 mb-1 line-clamp-2">
-                    {product.name}
-                </h3>
-
-                <div className="flex items-end gap-2 mb-4">
-                    <span className="text-2xl font-bold text-emerald-600">
-                        ₹{product.price.toLocaleString()}
-                    </span>
-                    <span className="text-sm text-gray-500">/{product.unit}</span>
-                </div>
-
-                {/* Features */}
-                {product.features.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-4">
-                        {product.features.slice(0, 3).map((feature, idx) => (
-                            <span
-                                key={idx}
-                                className="text-xs px-3 py-1 rounded-full bg-white/60 border border-gray-200 text-gray-700"
-                            >
-                                {feature}
-                            </span>
-                        ))}
-                    </div>
-                )}
-
-                {/* Specs */}
-                <div className="grid grid-cols-2 gap-3 text-center text-sm text-gray-700 border-y border-gray-200 py-4 mb-5">
-                    <div>
-                        <p className="text-xs text-gray-400 uppercase">Purity</p>
-                        <p className="font-semibold">{product.purity}</p>
-                    </div>
-                    <div>
-                        <p className="text-xs text-gray-400 uppercase">Shelf Life</p>
-                        <p className="font-semibold">{product.shelfLife}</p>
-                    </div>
-                    <div>
-                        <p className="text-xs text-gray-400 uppercase">CAS No</p>
-                        <p className="font-mono text-xs">{product.casNo || 'N/A'}</p>
-                    </div>
-                    <div>
-                        <p className="text-xs text-gray-400 uppercase">Delivery</p>
-                        <p className="font-semibold text-emerald-600">{product.deliveryTime}</p>
-                    </div>
-                </div>
-
-                {/* CTA */}
-                <button
-                    onClick={() => onInquiry(product)}
-                    disabled={!product.available}
-                    className={`w-full py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 ${product.available
-                            ? 'bg-emerald-600/90 text-white hover:bg-emerald-700 shadow-md hover:shadow-lg'
-                            : 'bg-gray-200 text-gray-400 cursor-not-allowed'
-                        }`}
-                >
-                    {product.available ? 'Send Inquiry' : 'Unavailable'}
-                </button>
-            </div>
+        <div className="mt-auto flex items-center gap-3 pt-5">
+          <Link href={href} className="btn btn-outline flex-1 px-3 py-2.5">
+            Specifications
+          </Link>
+          <Link
+            href={`/request-quote?category=${category.slug}&product=${encodeURIComponent(product.name)}`}
+            className="btn btn-primary flex-1 px-3 py-2.5"
+          >
+            Request Quote
+          </Link>
         </div>
-    )
+      </div>
+    </article>
+  )
 }

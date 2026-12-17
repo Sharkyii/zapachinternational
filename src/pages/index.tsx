@@ -1,148 +1,185 @@
-import Head from 'next/head'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
+import type { CSSProperties } from 'react'
+import { ArrowRight } from 'lucide-react'
+import Seo, { organizationJsonLd } from '@/components/Seo'
+import CtaBand from '@/components/CtaBand'
+import GroupCompanies from '@/components/GroupCompanies'
+import CategoryVisual from '@/components/CategoryVisual'
+import CountUp from '@/components/CountUp'
+import HeroSlides, { type HeroSlide } from '@/components/HeroSlides'
+import Photo from '@/components/Photo'
+import Reveal from '@/components/Reveal'
+import { CATEGORIES } from '@/config/categories'
+import { SITE, yearsInBusiness } from '@/config/site'
+import { catalogueProducts } from '@/lib/catalogue'
 
-export default function Home() {
-    return (
-        <>
-            <Head>
-                <title>Zapach International | Essential Oils & Fragrances</title>
-            </Head>
+const SLIDES: HeroSlide[] = [
+  { photo: 'spices-dark', label: 'Spice oleoresins & powders' },
+  { photo: 'oil-vials', label: 'Essential oils' },
+  { photo: 'process-plant', label: 'Controlled processing' },
+]
 
-            {/* HOME HERO */}
-            <section id="home" className="min-h-[85vh] flex flex-col justify-center items-center text-center text-white px-5" style={{
-                background: 'linear-gradient(rgba(6,78,59,.75),rgba(6,78,59,.75)), url("https://images.unsplash.com/photo-1608571423902-eed4a5ad8108") center/cover'
-            }}>
-                <motion.h2
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8 }}
-                    className="font-['Playfair_Display'] text-5xl md:text-[3.4rem] mb-[10px]"
+const PROCESS = [
+  { title: 'Material selection', text: 'Raw materials are selected for origin, quality and consistency.' },
+  { title: 'Controlled processing', text: 'Products are processed hygienically under controlled conditions.' },
+  { title: 'Quality testing', text: 'Each batch is checked for purity and conformity to specification.' },
+  { title: 'Packing & dispatch', text: 'Packed to preserve product integrity for domestic and export shipment.' },
+]
+
+const rise = (ms: number) => ({ '--rise-delay': `${ms}ms` }) as CSSProperties
+
+export const getStaticProps = async () => {
+  const counts = Object.fromEntries(CATEGORIES.map((c) => [c.slug, catalogueProducts(c.slug).length]))
+  return { props: { counts } }
+}
+
+export default function Home({ counts }: { counts: Record<string, number> }) {
+  const total = Object.values(counts).reduce((a, b) => a + b, 0)
+  const facts = [
+    { value: yearsInBusiness(), suffix: '+', label: `Years in operation · Est. ${SITE.established}` },
+    { value: CATEGORIES.length, label: 'Product categories' },
+    total > 0
+      ? { value: Math.floor(total / 10) * 10, suffix: '+', label: 'Products in our range' }
+      : { value: SITE.documents.length, label: 'Quality documents on request' },
+    { value: 6, label: 'Industries served' },
+  ]
+
+  return (
+    <>
+      <Seo
+        description={`${SITE.name} is a ${SITE.businessType.toLowerCase()} of essential oils, spice oleoresins, flavours, fragrances, carrier oils and natural powders, based in Kadi, Gujarat, India.`}
+        jsonLd={organizationJsonLd()}
+      />
+
+      <HeroSlides slides={SLIDES}>
+        <div className="max-w-3xl 3xl:max-w-4xl">
+          <p className="eyebrow eyebrow-light rise" style={rise(100)}>
+            {SITE.businessType} · Est. {SITE.established}
+          </p>
+          <h1 className="display-heading rise mt-5 text-white" style={rise(220)}>
+            Essential Oils, Oleoresins and Aroma Ingredients
+          </h1>
+          <p className="lead rise mt-6 max-w-2xl text-brand-100/90" style={rise(380)}>
+            {SITE.name} supplies natural essential oils, spice oleoresins, flavours, fragrances, carrier oils and
+            botanical powders from Kadi, Gujarat.
+          </p>
+          <div className="rise mt-10 flex flex-col gap-3 sm:flex-row" style={rise(520)}>
+            <Link href="/request-quote" className="btn btn-accent">
+              Request a Quotation
+            </Link>
+            <Link href="/products" className="btn btn-outline-light">
+              View Product Range
+            </Link>
+          </div>
+        </div>
+      </HeroSlides>
+
+      {/* Key facts */}
+      <section className="border-b border-line bg-white">
+        <dl className="container-site grid grid-cols-2 lg:grid-cols-4">
+          {facts.map((f, i) => (
+            <Reveal
+              key={f.label}
+              delay={i * 70}
+              className={`flex flex-col-reverse justify-end border-line px-3 py-6 sm:px-5 md:py-8 lg:px-8 ${
+                i % 2 === 1 ? 'border-l' : ''
+              } ${i >= 2 ? 'border-t lg:border-t-0' : ''} ${i === 2 ? 'lg:border-l' : ''}`}
+            >
+              <dt className="mt-1.5 text-[11px] uppercase leading-snug tracking-[0.12em] text-ink-muted sm:text-xs">
+                {f.label}
+              </dt>
+              <dd className="font-serif text-3xl font-semibold text-brand-800 md:text-4xl">
+                <CountUp value={f.value} suffix={f.suffix} />
+              </dd>
+            </Reveal>
+          ))}
+        </dl>
+      </section>
+
+      {/* Product range */}
+      <section className="section bg-paper">
+        <div className="container-site">
+          <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <p className="eyebrow">Product range</p>
+              <h2 className="section-heading">Six categories for industrial buyers</h2>
+            </div>
+            <Link href="/products" className="link-arrow shrink-0">
+              View all products <ArrowRight size={16} aria-hidden />
+            </Link>
+          </Reveal>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {CATEGORIES.map((c, i) => (
+              <Reveal key={c.slug} delay={(i % 3) * 80}>
+                <Link
+                  href={`/categories/${c.slug}`}
+                  className="card group flex h-full flex-col overflow-hidden transition-shadow duration-300 hover:shadow-md"
                 >
-                    Pure Nature, Precisely Crafted
-                </motion.h2>
-                <motion.p
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ delay: 0.2, duration: 0.8 }}
-                    className="max-w-[950px] text-lg font-medium mt-5"
-                >
-                    Zapach International is one of the most eminent names in the market of Mahesana,
-                    delivering premium-quality essential oils, oleoresins, flavours, and aroma solutions.
-                </motion.p>
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: 0.5 }}
-                >
-                    <Link href="/contact-us" className="cta-button mt-[30px]">
-                        Get In Touch
-                    </Link>
-                </motion.div>
-            </section>
-
-            {/* ABOUT SUMMARY */}
-            <section className="section-padding">
-                <div className="section-title">
-                    <h2>About Us</h2>
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-[50px] items-center">
-                    <img
-                        src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&q=80&w=800"
-                        alt="Essential Oils Extraction"
-                        className="rounded-2xl shadow-lg w-full h-[420px] object-cover"
-                    />
-                    <div className="space-y-4">
-                        <p>
-                            Zapach International is a Mahesana (Gujarat, India) based company operating since 2014.
-                            Under the leadership of Mr. Hardik Kansagara, we specialize in manufacturing,
-                            exporting, and supplying a diverse range of oils and aroma products.
-                        </p>
-                        <p>
-                            Our products are hygienically processed under controlled conditions, ensuring
-                            purity, safety, and extended shelf life. We also offer premium air freshener gels
-                            and natural powders, serving a wide clientele across India and global markets.
-                        </p>
+                  <div className="relative aspect-[16/10] overflow-hidden bg-brand-50">
+                    <CategoryVisual slug={c.slug} />
+                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="flex items-baseline justify-between gap-3">
+                      <h3 className="text-xl transition-colors group-hover:text-brass-700">{c.title}</h3>
+                      {counts[c.slug] > 0 && (
+                        <span className="shrink-0 text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted">
+                          {counts[c.slug]} products
+                        </span>
+                      )}
                     </div>
-                </div>
-            </section>
+                    <p className="mt-2 flex-1 text-sm text-ink-soft">{c.summary}</p>
+                    <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-800">
+                      View products <ArrowRight size={15} aria-hidden />
+                    </span>
+                  </div>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            {/* EXPERTISE PREVIEW */}
-            <section className="section-padding bg-[var(--light)]">
-                <div className="section-title">
-                    <h2>Our Expertise</h2>
-                </div>
+      {/* About & Quality */}
+      <section className="section bg-white">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <Reveal>
+              <p className="eyebrow">About &amp; quality</p>
+              <h2 className="section-heading">A dependable source since {SITE.established}</h2>
+              <p className="mt-4 text-ink-soft">
+                Based in Kadi, District Mahesana, Gujarat under the leadership of {SITE.leadership}, {SITE.name}{' '}
+                processes natural oils and extracts hygienically to agreed specifications, supported by{' '}
+                {SITE.documents.join(', ')}.
+              </p>
+            </Reveal>
+            <ol className="mt-8 grid gap-px overflow-hidden rounded-sm border border-line bg-line sm:grid-cols-2">
+              {PROCESS.map((step, i) => (
+                <li key={step.title} className="bg-paper p-5">
+                  <span className="font-serif text-2xl text-brass-600">{String(i + 1).padStart(2, '0')}</span>
+                  <h3 className="mt-1.5 text-base">{step.title}</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-ink-soft">{step.text}</p>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-7 flex flex-wrap gap-6">
+              <Link href="/about-us" className="link-arrow">
+                Company profile <ArrowRight size={15} aria-hidden />
+              </Link>
+              <Link href="/quality" className="link-arrow">
+                Quality &amp; documentation <ArrowRight size={15} aria-hidden />
+              </Link>
+            </div>
+          </div>
 
-                <div className="expertise-grid">
-                    {[
-                        { title: "Essential Oils", slug: "essential-oils", img: "https://images.unsplash.com/photo-1602928321679-560bb453f190?auto=format&fit=crop&q=80&w=400" },
-                        { title: "Flavours", slug: "flavours", img: "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&q=80&w=400" },
-                        { title: "Oleoresins", slug: "oleoresins", img: "https://images.unsplash.com/photo-1532187863486-abf9bdad1b4c?auto=format&fit=crop&q=80&w=400" },
-                        { title: "Fragrances", slug: "fragrances", img: "https://images.unsplash.com/photo-1541604193435-225878996233?auto=format&fit=crop&q=80&w=400" },
-                        { title: "Aromatherapy Oils", slug: "essential-oils", img: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&q=80&w=400" },
-                        { title: "Carrier Oils", slug: "carrier-oils", img: "https://images.unsplash.com/photo-1611080626919-7cf5a9caab53?auto=format&fit=crop&q=80&w=400" }
-                    ].map((cat, idx) => (
-                        <Link href={`/categories/${cat.slug}`} className="expertise-card group" key={idx}>
-                            <div className="expertise-inner">
-                                <div className="expertise-face front border border-gray-100 flex flex-col items-center justify-center">
-                                    <h3 className="text-xl text-[var(--primary)] mb-2">{cat.title}</h3>
-                                    <span className="text-[var(--secondary)] text-sm font-bold">View Products →</span>
-                                </div>
-                                <div className="expertise-face back text-center p-0 overflow-hidden" style={{
-                                    background: `linear-gradient(rgba(6,78,59,.85),rgba(6,78,59,.85)), url("${cat.img}") center/cover`
-                                }}>
-                                    <p className="px-4 font-bold text-white text-lg">Premium {cat.title} Solutions</p>
-                                </div>
-                            </div>
-                        </Link>
-                    ))}
-                </div>
-                <div className="text-center mt-10">
-                    <Link href="/category" className="text-[var(--primary)] font-bold border-b-2 border-[var(--primary)] pb-1 hover:text-[var(--secondary)] hover:border-[var(--secondary)] transition-all">
-                        View All Categories
-                    </Link>
-                </div>
-            </section>
+          <Reveal variant="mask" className="overflow-hidden rounded-sm">
+            <Photo name="oil-dropper" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full" />
+          </Reveal>
+        </div>
+      </section>
 
-            {/* TEAM/OFFER */}
-            <section className="section-padding">
-                <div className="section-title"><h2>What We Offer</h2></div>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-                    <div className="text-center group">
-                        <div className="overflow-hidden rounded-2xl shadow-md mb-5 h-[240px]">
-                            <img
-                                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&q=80&w=800"
-                                alt="Our Mentor"
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                            />
-                        </div>
-                        <h3 className="text-xl mb-3 text-[var(--primary)]">Our Mentor</h3>
-                        <p className="text-sm text-gray-600">Founded under the vision of Mr. Hardik Kansagara, guiding excellence since 2014.</p>
-                    </div>
-                    <div className="text-center group">
-                        <div className="overflow-hidden rounded-2xl shadow-md mb-5 h-[240px]">
-                            <img
-                                src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&q=80&w=800"
-                                alt="Packaging"
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                            />
-                        </div>
-                        <h3 className="text-xl mb-3 text-[var(--primary)]">Packaging</h3>
-                        <p className="text-sm text-gray-600">Advanced packaging ensuring long-term integrity and product safety.</p>
-                    </div>
-                    <div className="text-center group">
-                        <div className="overflow-hidden rounded-2xl shadow-md mb-5 h-[240px]">
-                            <img
-                                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
-                                alt="Team Work"
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                            />
-                        </div>
-                        <h3 className="text-xl mb-3 text-[var(--primary)]">Team Work</h3>
-                        <p className="text-sm text-gray-600">Experienced professionals committed to quality and timely delivery.</p>
-                    </div>
-                </div>
-            </section>
-        </>
-    )
+      <GroupCompanies />
+      <CtaBand />
+    </>
+  )
 }

@@ -1,54 +1,36 @@
-// Product types for Google Sheets integration
+// Product data: from the built-in catalogue (src/data/catalogue), or from the Google Sheet once connected.
 
 export interface Product {
-    name: string;
-    price: number;
-    currency: string;
-    unit: string;
-    casNo: string;
-    features: string[];
-    productType: string;
-    purity: string;
-    shelfLife: string;
-    deliveryTime: string;
-    imageUrl: string;
-    safeToUse: boolean;
-    available: boolean;
+  slug: string
+  name: string
+  price: number
+  currency: string
+  unit: string
+  casNo: string
+  features: string[]
+  productType: string
+  purity: string
+  shelfLife: string
+  deliveryTime: string
+  imageUrl: string
+  safeToUse: boolean
+  available: boolean
+  // Optional columns: add any of these headers to a sheet tab to show them on the site
+  botanicalName: string
+  plantPart: string
+  extractionMethod: string
+  origin: string
+  appearance: string
+  packaging: string
+  moq: string
+  applications: string[]
+  description: string
+  /** Sub-group within the category, e.g. "Mint oils" */
+  group: string
+  /** Highlighted as a most-requested product */
+  popular: boolean
+  /** Category-specific specification rows, e.g. ["Standardisation", "40% piperine"] */
+  specs: [string, string][]
 }
 
-export interface Inquiry {
-    category: string;
-    productName: string;
-    quantity: number;
-    scale: 'grams' | 'kilograms' | 'liters' | 'milliliters';
-    email: string;
-    phone: string;
-    additionalDetails: string;
-    submittedAt: string;
-}
-
-export type CategorySlug =
-    | 'essential-oils'
-    | 'oleoresins'
-    | 'flavours'
-    | 'fragrances'
-    | 'carrier-oils'
-    | 'natural-powders';
-
-export const CATEGORY_SHEET_MAP: Record<CategorySlug, string> = {
-    'essential-oils': 'Essential_Oils',
-    'oleoresins': 'Oleoresins',
-    'flavours': 'Flavours',
-    'fragrances': 'Fragrances',
-    'carrier-oils': 'Carrier_Oils',
-    'natural-powders': 'Natural_Powders',
-};
-
-export const CATEGORY_TITLES: Record<CategorySlug, string> = {
-    'essential-oils': 'Essential Oils',
-    'oleoresins': 'Oleoresins',
-    'flavours': 'Flavours',
-    'fragrances': 'Fragrances',
-    'carrier-oils': 'Carrier Oils',
-    'natural-powders': 'Natural Powders',
-};
+export type { CategorySlug } from './config/categories'
