@@ -1,1 +1,586 @@
-{"category":"fragrances","products":[]}
+{
+  "category": "fragrances",
+  "products": [
+    {
+      "name": "Soap Fragrance – Classic Floral",
+      "group": "Personal care",
+      "popular": true,
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Toilet soaps",
+        "Body wash"
+      ]
+    },
+    {
+      "name": "Soap Fragrance – Sandal Type",
+      "group": "Personal care",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Toilet soaps",
+        "Bathing bars"
+      ]
+    },
+    {
+      "name": "Body Wash Fragrance – Fresh Citrus",
+      "group": "Personal care",
+      "olfactiveFamily": "Citrus",
+      "applications": [
+        "Body wash",
+        "Shower gel"
+      ]
+    },
+    {
+      "name": "Shampoo Fragrance – Fruity Floral",
+      "group": "Personal care",
+      "popular": true,
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Shampoo",
+        "Conditioner"
+      ]
+    },
+    {
+      "name": "Herbal Shampoo Fragrance",
+      "group": "Personal care",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Shampoo",
+        "Hair oil"
+      ]
+    },
+    {
+      "name": "Talc Fragrance – Powdery Floral",
+      "group": "Personal care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Talcum powder",
+        "Prickly heat powder"
+      ]
+    },
+    {
+      "name": "Deodorant Fragrance – Fresh",
+      "group": "Personal care",
+      "popular": true,
+      "olfactiveFamily": "Fougère",
+      "applications": [
+        "Deodorant sprays",
+        "Body sprays"
+      ]
+    },
+    {
+      "name": "Hair Oil Fragrance – Jasmine",
+      "group": "Personal care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Hair oil",
+        "Coconut hair oil"
+      ]
+    },
+    {
+      "name": "Cream & Lotion Fragrance",
+      "group": "Personal care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Face cream",
+        "Body lotion"
+      ]
+    },
+    {
+      "name": "Baby Care Fragrance",
+      "group": "Personal care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Baby powder",
+        "Baby oil",
+        "Baby soap"
+      ]
+    },
+    {
+      "name": "Oudh Perfume Oil",
+      "group": "Fine fragrance types",
+      "popular": true,
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Attars",
+        "Perfumes",
+        "Bakhoor"
+      ]
+    },
+    {
+      "name": "White Musk Perfume Oil",
+      "group": "Fine fragrance types",
+      "popular": true,
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Attars",
+        "Perfumes",
+        "Body mists"
+      ]
+    },
+    {
+      "name": "Amber Perfume Oil",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Attars",
+        "Perfumes",
+        "Candles"
+      ]
+    },
+    {
+      "name": "Rose Attar Type",
+      "group": "Fine fragrance types",
+      "popular": true,
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Attars",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Mitti Attar Type",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Attars",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Sandal Attar Type",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Attars",
+        "Perfumes",
+        "Incense"
+      ]
+    },
+    {
+      "name": "Shamama Attar Type",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Attars",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Mogra Attar Type",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Attars",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Hina Attar Type",
+      "group": "Fine fragrance types",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Attars",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Detergent Powder Fragrance",
+      "group": "Household & fabric care",
+      "popular": true,
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Detergent powder",
+        "Detergent cake"
+      ]
+    },
+    {
+      "name": "Liquid Detergent Fragrance",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Liquid detergent",
+        "Laundry pods"
+      ]
+    },
+    {
+      "name": "Fabric Softener Fragrance",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Fabric softener",
+        "Fabric conditioner"
+      ]
+    },
+    {
+      "name": "Floor Cleaner Fragrance – Lavender",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Floor cleaner",
+        "Surface cleaner"
+      ]
+    },
+    {
+      "name": "Floor Cleaner Fragrance – Pine",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Floor cleaner",
+        "Disinfectant"
+      ]
+    },
+    {
+      "name": "Dishwash Fragrance – Lemon",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Citrus",
+      "applications": [
+        "Dishwash liquid",
+        "Dishwash bar"
+      ]
+    },
+    {
+      "name": "Toilet Cleaner Fragrance",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Toilet cleaner",
+        "Bathroom cleaner"
+      ]
+    },
+    {
+      "name": "Phenyl Fragrance",
+      "group": "Household & fabric care",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Phenyl",
+        "Disinfectant"
+      ]
+    },
+    {
+      "name": "Room Spray Fragrance – Ocean Breeze",
+      "group": "Air care",
+      "popular": true,
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Room sprays",
+        "Aerosols"
+      ]
+    },
+    {
+      "name": "Air Freshener Gel Fragrance",
+      "group": "Air care",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Gel fresheners",
+        "Bathroom fresheners"
+      ]
+    },
+    {
+      "name": "Car Freshener Fragrance",
+      "group": "Air care",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Car fresheners",
+        "Vent clips",
+        "Hanging cards"
+      ]
+    },
+    {
+      "name": "Reed Diffuser Fragrance",
+      "group": "Air care",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Reed diffusers",
+        "Electric diffusers"
+      ]
+    },
+    {
+      "name": "Candle Fragrance – Vanilla",
+      "group": "Air care",
+      "olfactiveFamily": "Gourmand",
+      "applications": [
+        "Scented candles",
+        "Wax melts"
+      ]
+    },
+    {
+      "name": "Rose Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "popular": true,
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Dhoop"
+      ]
+    },
+    {
+      "name": "Mogra Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Dhoop"
+      ]
+    },
+    {
+      "name": "Champa Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Dhoop"
+      ]
+    },
+    {
+      "name": "Sandal Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Agarbatti",
+        "Dhoop",
+        "Cones"
+      ]
+    },
+    {
+      "name": "Lavender Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Cones"
+      ]
+    },
+    {
+      "name": "Loban Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Dhoop",
+        "Agarbatti",
+        "Sambrani cups"
+      ]
+    },
+    {
+      "name": "Guggal Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Dhoop",
+        "Agarbatti",
+        "Havan cups"
+      ]
+    },
+    {
+      "name": "Nag Champa Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Agarbatti",
+        "Cones"
+      ]
+    },
+    {
+      "name": "Kewda Agarbatti Fragrance",
+      "group": "Incense & agarbatti",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Dhoop"
+      ]
+    },
+    {
+      "name": "Jasmine Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Soaps",
+        "Hair oil",
+        "Agarbatti"
+      ]
+    },
+    {
+      "name": "Rose Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Soaps",
+        "Cosmetics",
+        "Rose water"
+      ]
+    },
+    {
+      "name": "Lavender Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Soaps",
+        "Cleaners",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Lily Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Soaps",
+        "Shampoo",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Rajnigandha (Tuberose) Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Perfumes",
+        "Agarbatti",
+        "Soaps"
+      ]
+    },
+    {
+      "name": "Lotus Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Agarbatti",
+        "Soaps",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Gardenia Fragrance",
+      "group": "Floral notes",
+      "olfactiveFamily": "Floral",
+      "applications": [
+        "Body lotion",
+        "Soaps"
+      ]
+    },
+    {
+      "name": "Lemon Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Citrus",
+      "applications": [
+        "Dishwash",
+        "Soaps",
+        "Cleaners"
+      ]
+    },
+    {
+      "name": "Orange Blossom Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Citrus",
+      "applications": [
+        "Body wash",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Lime & Mint Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Citrus",
+      "applications": [
+        "Shower gel",
+        "Deodorant"
+      ]
+    },
+    {
+      "name": "Green Tea Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Soaps",
+        "Shampoo",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Aqua Fresh Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Deodorant",
+        "Body wash",
+        "Detergent"
+      ]
+    },
+    {
+      "name": "Neem & Tulsi Fragrance",
+      "group": "Fresh & citrus",
+      "olfactiveFamily": "Fresh / aquatic",
+      "applications": [
+        "Herbal soaps",
+        "Face wash"
+      ]
+    },
+    {
+      "name": "Sandalwood Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Soaps",
+        "Talc",
+        "Agarbatti"
+      ]
+    },
+    {
+      "name": "Vetiver (Khus) Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Soaps",
+        "Attars",
+        "Air care"
+      ]
+    },
+    {
+      "name": "Cedarwood Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Deodorant",
+        "Candles"
+      ]
+    },
+    {
+      "name": "Patchouli Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Woody",
+      "applications": [
+        "Perfumes",
+        "Incense",
+        "Soaps"
+      ]
+    },
+    {
+      "name": "Vanilla Amber Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Gourmand",
+      "applications": [
+        "Candles",
+        "Body mists",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Spicy Oriental Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Oriental / amber",
+      "applications": [
+        "Deodorant",
+        "Perfumes"
+      ]
+    },
+    {
+      "name": "Classic Fougère Fragrance",
+      "group": "Woody & oriental",
+      "olfactiveFamily": "Fougère",
+      "applications": [
+        "Aftershave",
+        "Deodorant",
+        "Soaps"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { formatPrice } from '@/components/ProductCard'
 import EnquiryToggle from '@/components/EnquiryToggle'
 import WhatsAppIcon from '@/components/WhatsAppIcon'
 import { CategoryInfo, getCategory } from '@/config/categories'
+import { groupPhoto } from '@/config/groupPhotos'
 import { SITE, whatsappLink } from '@/config/site'
 import CategoryVisual from '@/components/CategoryVisual'
 import { fetchCategoryProducts } from '@/utils/googleSheets'
@@ -103,7 +104,7 @@ function ProductView({ category, product, related }: ProductProps) {
           { name: category.title, href: `/categories/${category.slug}` },
           { name: product.name },
         ]}
-        photo={category.photo}
+        photo={groupPhoto(product.group) ?? category.photo}
       />
 
       <section className="section">

@@ -1,1 +1,707 @@
-{"category":"flavours","products":[]}
+{
+  "category": "flavours",
+  "products": [
+    {
+      "name": "Alphonso Mango Flavour",
+      "group": "Fruit flavours",
+      "popular": true,
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Mango drinks & pulps",
+        "Ice cream",
+        "Confectionery",
+        "Bakery fillings"
+      ]
+    },
+    {
+      "name": "Totapuri Mango Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Juices & nectars",
+        "Jams",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Strawberry Flavour",
+      "group": "Fruit flavours",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Milkshakes",
+        "Ice cream",
+        "Yoghurt",
+        "Biscuit creams"
+      ]
+    },
+    {
+      "name": "Orange Flavour",
+      "group": "Fruit flavours",
+      "popular": true,
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Soft drinks",
+        "Powdered drink mixes",
+        "Candy",
+        "Pharmaceutical syrups"
+      ]
+    },
+    {
+      "name": "Lemon Flavour",
+      "group": "Fruit flavours",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Soft drinks",
+        "Biscuits",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Pineapple Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Bakery & cakes",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Banana Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Milkshakes",
+        "Bakery",
+        "Baby food"
+      ]
+    },
+    {
+      "name": "Guava Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Juices & nectars",
+        "Candy",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Litchi Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Jelly & desserts",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Jamun Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Ice cream & kulfi",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Apple Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Juices",
+        "Candy",
+        "Bakery fillings"
+      ]
+    },
+    {
+      "name": "Raspberry Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Desserts",
+        "Confectionery"
+      ]
+    },
+    {
+      "name": "Blueberry Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Muffins & bakery",
+        "Yoghurt",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Black Currant Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice cream",
+        "Candy",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Watermelon Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Candy",
+        "Frozen desserts"
+      ]
+    },
+    {
+      "name": "Kala Khatta Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice gola & syrups",
+        "Candy",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Mixed Fruit Flavour",
+      "group": "Fruit flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Jams",
+        "Beverages",
+        "Bakery & cakes"
+      ]
+    },
+    {
+      "name": "Vanilla Flavour",
+      "group": "Dairy & sweet",
+      "popular": true,
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice cream",
+        "Bakery & cakes",
+        "Chocolate",
+        "Dairy drinks"
+      ]
+    },
+    {
+      "name": "Butter Flavour",
+      "group": "Dairy & sweet",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Biscuits & cookies",
+        "Popcorn",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Fresh Cream Flavour",
+      "group": "Dairy & sweet",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice cream",
+        "Desserts",
+        "Bakery fillings"
+      ]
+    },
+    {
+      "name": "Caramel Flavour",
+      "group": "Dairy & sweet",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Confectionery",
+        "Bakery",
+        "Coffee drinks"
+      ]
+    },
+    {
+      "name": "Butterscotch Flavour",
+      "group": "Dairy & sweet",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice cream",
+        "Cakes",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Chocolate Flavour",
+      "group": "Dairy & sweet",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Milk drinks",
+        "Biscuits",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Condensed Milk Flavour",
+      "group": "Dairy & sweet",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Indian sweets",
+        "Dairy drinks",
+        "Toffees"
+      ]
+    },
+    {
+      "name": "Milk Flavour",
+      "group": "Dairy & sweet",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Dairy beverages",
+        "Milk powders",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Coffee Flavour",
+      "group": "Dairy & sweet",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Cold coffee",
+        "Candy",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Ghee Flavour",
+      "group": "Dairy & sweet",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Indian sweets",
+        "Biscuits",
+        "Vanaspati"
+      ]
+    },
+    {
+      "name": "Elaichi (Cardamom) Flavour",
+      "group": "Indian & traditional",
+      "popular": true,
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Indian sweets",
+        "Tea premixes",
+        "Dairy drinks"
+      ]
+    },
+    {
+      "name": "Kesar (Saffron) Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Indian sweets",
+        "Kulfi & ice cream",
+        "Flavoured milk"
+      ]
+    },
+    {
+      "name": "Kesar Pista Flavour",
+      "group": "Indian & traditional",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Ice cream",
+        "Flavoured milk",
+        "Mithai"
+      ]
+    },
+    {
+      "name": "Paan Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Mouth fresheners",
+        "Ice cream",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Rose Flavour",
+      "group": "Indian & traditional",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Sharbat & syrups",
+        "Indian sweets",
+        "Falooda"
+      ]
+    },
+    {
+      "name": "Khus Flavour",
+      "group": "Indian & traditional",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Sharbat & syrups",
+        "Beverages",
+        "Ice gola"
+      ]
+    },
+    {
+      "name": "Jaljeera Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Drink premixes",
+        "Candy"
+      ]
+    },
+    {
+      "name": "Masala Chai Flavour",
+      "group": "Indian & traditional",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Tea premixes",
+        "Instant tea",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Kulfi Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Frozen desserts",
+        "Flavoured milk",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Rabdi Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Indian sweets",
+        "Ice cream",
+        "Dairy desserts"
+      ]
+    },
+    {
+      "name": "Thandai Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Flavoured milk",
+        "Ice cream"
+      ]
+    },
+    {
+      "name": "Badam (Almond) Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Badam milk",
+        "Ice cream",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Gulkand Flavour",
+      "group": "Indian & traditional",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Paan & mouth fresheners",
+        "Ice cream",
+        "Mithai"
+      ]
+    },
+    {
+      "name": "Cola Flavour",
+      "group": "Beverage flavours",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Carbonated soft drinks",
+        "Candy",
+        "Syrups"
+      ]
+    },
+    {
+      "name": "Ginger Ale Flavour",
+      "group": "Beverage flavours",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Carbonated drinks",
+        "Mixers"
+      ]
+    },
+    {
+      "name": "Tonic Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Tonic water",
+        "Mixers"
+      ]
+    },
+    {
+      "name": "Energy Drink Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Energy drinks",
+        "Sports drinks"
+      ]
+    },
+    {
+      "name": "Lemon-Lime Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Carbonated soft drinks",
+        "Drink premixes"
+      ]
+    },
+    {
+      "name": "Green Apple Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Beverages",
+        "Candy",
+        "Jelly"
+      ]
+    },
+    {
+      "name": "Nimbu Soda Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Carbonated drinks",
+        "Drink premixes"
+      ]
+    },
+    {
+      "name": "Jeera Soda Flavour",
+      "group": "Beverage flavours",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Carbonated drinks",
+        "Masala soda"
+      ]
+    },
+    {
+      "name": "Cheese Flavour",
+      "group": "Savoury & seasoning",
+      "popular": true,
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Snack seasoning",
+        "Sauces",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Tomato Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Snack seasoning",
+        "Soups",
+        "Ketchup & sauces"
+      ]
+    },
+    {
+      "name": "Onion & Garlic Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Chips & namkeen",
+        "Soups",
+        "Instant noodles"
+      ]
+    },
+    {
+      "name": "Masala Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Chips & namkeen",
+        "Instant noodles",
+        "Seasonings"
+      ]
+    },
+    {
+      "name": "Peri-Peri Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Snack seasoning",
+        "Fries",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Smoke Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Barbecue sauces",
+        "Snacks",
+        "Processed meat"
+      ]
+    },
+    {
+      "name": "Chicken Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Soups",
+        "Instant noodles",
+        "Seasonings"
+      ]
+    },
+    {
+      "name": "Butter Garlic Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Snacks",
+        "Garlic bread",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Pudina (Mint) Masala Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Chips & namkeen",
+        "Chutneys",
+        "Seasonings"
+      ]
+    },
+    {
+      "name": "Sour Cream & Onion Flavour",
+      "group": "Savoury & seasoning",
+      "type": "Nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Potato chips",
+        "Dips"
+      ]
+    },
+    {
+      "name": "Peppermint Flavour",
+      "group": "Mint & cooling",
+      "popular": true,
+      "type": "Natural",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Chewing gum",
+        "Candy",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Spearmint Flavour",
+      "group": "Mint & cooling",
+      "type": "Natural",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Chewing gum",
+        "Toothpaste",
+        "Mouthwash"
+      ]
+    },
+    {
+      "name": "Mint Menthol Flavour",
+      "group": "Mint & cooling",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Lozenges",
+        "Mouth fresheners",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Cooling Agent Blend",
+      "group": "Mint & cooling",
+      "type": "Nature-identical",
+      "forms": "Liquid, powder",
+      "applications": [
+        "Chewing gum",
+        "Candy",
+        "Oral care",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Eucalyptus Mint Flavour",
+      "group": "Mint & cooling",
+      "type": "Natural & nature-identical",
+      "forms": "Liquid (water-soluble), oil-soluble, powder / spray-dried, emulsion",
+      "applications": [
+        "Lozenges",
+        "Cough syrups",
+        "Candy"
+      ]
+    }
+  ]
+}

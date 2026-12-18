@@ -109,6 +109,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
   const [error, setError] = useState('')
   const [reference, setReference] = useState('')
+  const [confirmationSent, setConfirmationSent] = useState(true)
   const enquiryList = useEnquiryList()
   const listNames = enquiryList.items.map((i) => i.name).join(', ')
 
@@ -163,6 +164,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
       const data = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(data.error || 'Submission failed')
       setReference(data.reference || '')
+      setConfirmationSent(data.confirmationSent !== false)
       setStatus('success')
       if (variant !== 'contact') enquiryList.clear()
     } catch (err) {
@@ -174,7 +176,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
   if (status === 'success') {
     return (
       <div className="card p-8 text-center md:p-12" role="status">
-        <CheckCircle2 size={40} className="mx-auto text-brand-700" aria-hidden />
+        <CheckCircle2 size={40} className="mx-auto text-brass-600" aria-hidden />
         <h2 className="mt-4 text-2xl">Thank you. Your enquiry has been received.</h2>
         {reference && (
           <p className="mt-3 text-sm text-ink-soft">
@@ -182,8 +184,17 @@ export default function LeadForm({ variant }: { variant: Variant }) {
           </p>
         )}
         <p className="mx-auto mt-3 max-w-md text-ink-soft">
-          A confirmation has been sent to <strong className="text-ink">{form.email}</strong>. Our team will respond
-          within one to two working days.
+          {confirmationSent ? (
+            <>
+              A confirmation has been sent to <strong className="text-ink">{form.email}</strong>. Our team will respond
+              within one to two working days.
+            </>
+          ) : (
+            <>
+              Our team will respond to <strong className="text-ink">{form.email}</strong> within one to two working
+              days.
+            </>
+          )}
         </p>
         <button
           type="button"
@@ -270,7 +281,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
           </div>
           <div>
             <label htmlFor="product" className="field-label">
-              Product name(s) <span className="text-brass-700">*</span>
+              Product name(s) <span className="text-clove-600">*</span>
             </label>
             <input
               id="product"
@@ -331,7 +342,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
       <div className="grid gap-5 md:grid-cols-2">
         <div>
           <label htmlFor="fullName" className="field-label">
-            Full name <span className="text-brass-700">*</span>
+            Full name <span className="text-clove-600">*</span>
           </label>
           <input
             id="fullName"
@@ -358,7 +369,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
         </div>
         <div>
           <label htmlFor="email" className="field-label">
-            Business email <span className="text-brass-700">*</span>
+            Business email <span className="text-clove-600">*</span>
           </label>
           <input
             id="email"
@@ -373,7 +384,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
         </div>
         <div>
           <label htmlFor="phone" className="field-label">
-            Phone / WhatsApp <span className="text-brass-700">*</span>
+            Phone / WhatsApp <span className="text-clove-600">*</span>
           </label>
           <input
             id="phone"
@@ -389,7 +400,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
         </div>
         <div className="md:col-span-2">
           <label htmlFor="country" className="field-label">
-            Country <span className="text-brass-700">*</span>
+            Country <span className="text-clove-600">*</span>
           </label>
           <input
             id="country"
@@ -412,7 +423,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
       <div>
         <label htmlFor="message" className="field-label">
           {isQuote ? 'Specifications or additional requirements' : 'Message'}
-          {!isQuote && <span className="text-brass-700"> *</span>}
+          {!isQuote && <span className="text-clove-600"> *</span>}
         </label>
         <textarea
           id="message"
@@ -427,10 +438,14 @@ export default function LeadForm({ variant }: { variant: Variant }) {
       </div>
 
       {status === 'error' && (
-        <div className="rounded-sm border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800" role="alert">
+        <div className="rounded-sm border border-clove-300 bg-clove-100 px-4 py-3 text-sm text-clove-800" role="alert">
           We could not submit your enquiry ({error}). Please try again, or contact us directly at{' '}
           <a href={`tel:${SITE.phones[0].tel}`} className="font-semibold underline">
             {SITE.phones[0].display}
+          </a>
+          ,{' '}
+          <a href={`mailto:${SITE.email}`} className="font-semibold underline">
+            {SITE.email}
           </a>{' '}
           or on{' '}
           <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
@@ -442,7 +457,7 @@ export default function LeadForm({ variant }: { variant: Variant }) {
 
       <div className="flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-ink-muted">
-          Your details are used only to respond to this enquiry. Fields marked <span className="text-brass-700">*</span>{' '}
+          Your details are used only to respond to this enquiry. Fields marked <span className="text-clove-600">*</span>{' '}
           are required.
         </p>
         <button type="submit" disabled={status === 'submitting'} className="btn btn-primary shrink-0">

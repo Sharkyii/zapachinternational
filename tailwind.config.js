@@ -23,16 +23,19 @@ module.exports = {
           300: '#dcc69c',
           100: '#f5eee1',
         },
-        /* Teal from the logo, used sparingly */
-        sea: {
-          700: '#2f6464',
-          500: '#4f8f8f',
-          100: '#e5f0ef',
+        /* Clove / burgundy secondary accent, used sparingly (required marks, alerts, highlights) */
+        clove: {
+          800: '#5c231d',
+          700: '#7a2e26',
+          600: '#9c3f2e',
+          500: '#b0583f',
+          300: '#e0b4a5',
+          100: '#f7ebe6',
         },
         ink: {
           DEFAULT: '#1f1c19',
           soft: '#4f4942',
-          muted: '#7a7268',
+          muted: '#6f675d',
         },
         paper: '#f8f5ef',
         line: '#e7e1d7',

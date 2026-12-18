@@ -1,1 +1,713 @@
-{"category":"oleoresins","products":[]}
+{
+  "category": "oleoresins",
+  "products": [
+    {
+      "name": "Capsicum Oleoresin",
+      "group": "Capsicum & paprika",
+      "popular": true,
+      "botanicalName": "Capsicum annuum / Capsicum frutescens",
+      "plantPart": "Dried fruits (chillies)",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "casNo": "8023-77-6",
+      "appearance": "Dark red to reddish-brown viscous liquid",
+      "standardisation": "Capsaicinoids 1–6.5% (approx. 160,000–1,000,000 SHU)",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Sauces and marinades",
+        "Snack seasonings",
+        "Processed meats",
+        "Pharmaceutical rubs and balms"
+      ]
+    },
+    {
+      "name": "Capsicum Oleoresin – Decolourised",
+      "group": "Capsicum & paprika",
+      "botanicalName": "Capsicum annuum / Capsicum frutescens",
+      "plantPart": "Dried fruits (chillies)",
+      "extractionMethod": "Solvent extraction, decolourised",
+      "standardisation": "Standardised on capsaicinoids; low colour",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Clear sauces and beverages",
+        "Light-coloured seasonings",
+        "Topical heat preparations"
+      ]
+    },
+    {
+      "name": "Paprika Oleoresin",
+      "group": "Capsicum & paprika",
+      "popular": true,
+      "botanicalName": "Capsicum annuum",
+      "plantPart": "Dried fruits",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "casNo": "68917-78-2",
+      "appearance": "Dark red viscous liquid",
+      "standardisation": "Colour value 20,000–100,000 CU",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Natural red-orange colour",
+        "Meat products and sausages",
+        "Snack seasonings",
+        "Cheese and dressings"
+      ]
+    },
+    {
+      "name": "Red Chilli Oleoresin",
+      "group": "Capsicum & paprika",
+      "botanicalName": "Capsicum annuum",
+      "plantPart": "Dried fruits (chillies)",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark red viscous liquid",
+      "standardisation": "Standardised on both colour value (CU) and pungency (SHU)",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Curries and ready meals",
+        "Chilli sauces",
+        "Snack seasonings"
+      ]
+    },
+    {
+      "name": "Turmeric Oleoresin",
+      "group": "Turmeric & curcumin",
+      "popular": true,
+      "botanicalName": "Curcuma longa",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark orange-brown viscous liquid to paste",
+      "standardisation": "Curcumin 20–45%",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Natural yellow colour",
+        "Curry blends and sauces",
+        "Pickles and mustards"
+      ]
+    },
+    {
+      "name": "Curcumin 95%",
+      "group": "Turmeric & curcumin",
+      "popular": true,
+      "botanicalName": "Curcuma longa",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Solvent extraction and crystallisation",
+      "origin": "India",
+      "casNo": "458-37-7",
+      "appearance": "Orange-yellow crystalline powder",
+      "standardisation": "Total curcuminoids 95%",
+      "solubility": "Soluble in ethanol and acetone; practically insoluble in water",
+      "applications": [
+        "Nutraceutical capsules and tablets",
+        "Food colour (E100)",
+        "Functional foods"
+      ]
+    },
+    {
+      "name": "Curcumin – Water-soluble",
+      "group": "Turmeric & curcumin",
+      "botanicalName": "Curcuma longa",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Solubilised curcumin with food-grade emulsifiers",
+      "appearance": "Yellow-orange liquid or powder",
+      "standardisation": "Curcumin 2–10%",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Beverages",
+        "Dairy and ice cream",
+        "Confectionery"
+      ]
+    },
+    {
+      "name": "Black Pepper Oleoresin",
+      "group": "Pepper",
+      "popular": true,
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Dried fruits (berries)",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark green to olive-green viscous liquid",
+      "standardisation": "Piperine 40–50%; volatile oil 15–25%",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat and sausage seasonings",
+        "Soups and sauces",
+        "Snack seasonings"
+      ]
+    },
+    {
+      "name": "White Pepper Oleoresin",
+      "group": "Pepper",
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Decorticated dried fruits",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "standardisation": "Standardised on piperine and volatile oil",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Light-coloured sauces and soups",
+        "Seafood and poultry seasonings",
+        "Dressings"
+      ]
+    },
+    {
+      "name": "Piperine 95%",
+      "group": "Pepper",
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Dried fruits (berries)",
+      "extractionMethod": "Solvent extraction and crystallisation",
+      "origin": "India",
+      "casNo": "94-62-2",
+      "appearance": "Pale yellow to off-white crystalline powder",
+      "standardisation": "Piperine 95%",
+      "solubility": "Soluble in ethanol and chloroform; practically insoluble in water",
+      "applications": [
+        "Nutraceuticals (bioavailability enhancer)",
+        "Dietary supplements"
+      ]
+    },
+    {
+      "name": "Cumin Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Cuminum cyminum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Curry and spice blends",
+        "Snack seasonings",
+        "Soups and sauces"
+      ]
+    },
+    {
+      "name": "Coriander Seed Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Coriandrum sativum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat products",
+        "Curry blends",
+        "Bakery and pickles"
+      ]
+    },
+    {
+      "name": "Celery Seed Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Apium graveolens",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark green viscous liquid",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Soups and broths",
+        "Sauces and dressings",
+        "Meat seasonings"
+      ]
+    },
+    {
+      "name": "Fennel Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Foeniculum vulgare",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Bakery and confectionery",
+        "Sausages",
+        "Mouth fresheners"
+      ]
+    },
+    {
+      "name": "Fenugreek Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Trigonella foenum-graecum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Curry blends",
+        "Maple and savoury flavours",
+        "Pickles"
+      ]
+    },
+    {
+      "name": "Dill Seed Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Anethum graveolens",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Pickles",
+        "Dressings and sauces",
+        "Seafood seasonings"
+      ]
+    },
+    {
+      "name": "Ajwain Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Trachyspermum ammi",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Snack seasonings",
+        "Savoury bakery",
+        "Ayurvedic preparations"
+      ]
+    },
+    {
+      "name": "Mustard Oleoresin",
+      "group": "Seed spices",
+      "botanicalName": "Brassica juncea",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Pickles",
+        "Mustard sauces",
+        "Dressings"
+      ]
+    },
+    {
+      "name": "Cardamom Oleoresin",
+      "group": "Aromatic spices",
+      "popular": true,
+      "botanicalName": "Elettaria cardamomum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark green to brown liquid",
+      "standardisation": "Volatile oil 50–60%",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Bakery and confectionery",
+        "Tea and coffee flavouring",
+        "Dairy desserts"
+      ]
+    },
+    {
+      "name": "Clove Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Syzygium aromaticum",
+      "plantPart": "Flower buds",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat seasonings",
+        "Bakery",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Nutmeg Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Myristica fragrans",
+      "plantPart": "Seeds (kernels)",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Bakery and desserts",
+        "Meat products",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Mace Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Myristica fragrans",
+      "plantPart": "Aril",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat and sausage seasonings",
+        "Bakery",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Cinnamon Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Cinnamomum verum",
+      "plantPart": "Bark",
+      "extractionMethod": "Solvent extraction",
+      "origin": "Sri Lanka",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Bakery",
+        "Confectionery",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Cassia Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Cinnamomum cassia",
+      "plantPart": "Bark",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Bakery",
+        "Confectionery",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Ginger Oleoresin",
+      "group": "Aromatic spices",
+      "popular": true,
+      "botanicalName": "Zingiber officinale",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Dark brown viscous liquid",
+      "standardisation": "Volatile oil 18–35%",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Beverages and ginger ale",
+        "Bakery and confectionery",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Garlic Oleoresin",
+      "group": "Aromatic spices",
+      "popular": true,
+      "botanicalName": "Allium sativum",
+      "plantPart": "Bulbs",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Sauces and marinades",
+        "Snack seasonings",
+        "Meat products"
+      ]
+    },
+    {
+      "name": "Onion Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Allium cepa",
+      "plantPart": "Bulbs",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Soups and sauces",
+        "Snack seasonings",
+        "Ready meals"
+      ]
+    },
+    {
+      "name": "Rosemary Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Salvia rosmarinus (syn. Rosmarinus officinalis)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat and poultry seasonings",
+        "Sauces",
+        "Savoury bakery"
+      ]
+    },
+    {
+      "name": "Star Anise Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Illicium verum",
+      "plantPart": "Fruits",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Confectionery",
+        "Beverages",
+        "Asian sauces and seasonings"
+      ]
+    },
+    {
+      "name": "Bay Leaf Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Laurus nobilis",
+      "plantPart": "Leaves",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Soups and broths",
+        "Meat seasonings",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Allspice (Pimento) Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Pimenta dioica",
+      "plantPart": "Dried fruits (berries)",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat products",
+        "Bakery",
+        "Pickles"
+      ]
+    },
+    {
+      "name": "Thyme Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Thymus vulgaris",
+      "plantPart": "Leaves and flowering tops",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Meat and poultry seasonings",
+        "Soups",
+        "Sauces"
+      ]
+    },
+    {
+      "name": "Oregano Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Origanum vulgare",
+      "plantPart": "Leaves",
+      "extractionMethod": "Solvent extraction",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Pizza and pasta sauces",
+        "Snack seasonings",
+        "Meat products"
+      ]
+    },
+    {
+      "name": "Curry Leaf Oleoresin",
+      "group": "Aromatic spices",
+      "botanicalName": "Murraya koenigii",
+      "plantPart": "Leaves",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Curry blends",
+        "Snack seasonings",
+        "Ready meals"
+      ]
+    },
+    {
+      "name": "Marigold Oleoresin",
+      "group": "Natural colours & extracts",
+      "popular": true,
+      "botanicalName": "Tagetes erecta",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction",
+      "origin": "India",
+      "appearance": "Orange-brown to dark brown paste",
+      "standardisation": "Standardised on total xanthophylls",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Lutein production",
+        "Poultry feed (yolk colour)",
+        "Natural colour"
+      ]
+    },
+    {
+      "name": "Lutein",
+      "group": "Natural colours & extracts",
+      "botanicalName": "Tagetes erecta",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction, saponification and crystallisation",
+      "origin": "India",
+      "casNo": "127-40-2",
+      "appearance": "Orange-red crystals, powder or oil suspension",
+      "standardisation": "Lutein 5–80% (by form)",
+      "solubility": "Oil-soluble; water-dispersible forms available",
+      "forms": "Crystals, powder, beadlets, oil suspension",
+      "applications": [
+        "Eye-health supplements",
+        "Functional foods",
+        "Natural colour"
+      ]
+    },
+    {
+      "name": "Annatto Extract – Oil-soluble (Bixin)",
+      "group": "Natural colours & extracts",
+      "botanicalName": "Bixa orellana",
+      "plantPart": "Seeds",
+      "extractionMethod": "Solvent extraction",
+      "casNo": "1393-63-1",
+      "appearance": "Orange to red-orange oily suspension",
+      "standardisation": "Standardised on bixin",
+      "solubility": "Oil-soluble",
+      "applications": [
+        "Cheese and butter",
+        "Bakery fats",
+        "Snacks"
+      ]
+    },
+    {
+      "name": "Annatto Extract – Water-soluble (Norbixin)",
+      "group": "Natural colours & extracts",
+      "botanicalName": "Bixa orellana",
+      "plantPart": "Seeds",
+      "extractionMethod": "Alkaline extraction",
+      "casNo": "1393-63-1",
+      "appearance": "Orange to red-brown liquid or powder",
+      "standardisation": "Standardised on norbixin",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Cheese",
+        "Dairy desserts",
+        "Cereals and bakery"
+      ]
+    },
+    {
+      "name": "Beetroot Extract",
+      "group": "Natural colours & extracts",
+      "botanicalName": "Beta vulgaris",
+      "plantPart": "Roots",
+      "extractionMethod": "Aqueous extraction and concentration",
+      "appearance": "Dark red-violet liquid or powder",
+      "standardisation": "Standardised on betanin (colour value)",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Dairy and yoghurt",
+        "Confectionery",
+        "Beverages"
+      ]
+    },
+    {
+      "name": "Rosemary Extract (Antioxidant)",
+      "group": "Natural colours & extracts",
+      "popular": true,
+      "botanicalName": "Salvia rosmarinus (syn. Rosmarinus officinalis)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Solvent extraction",
+      "casNo": "84604-14-8",
+      "appearance": "Yellow-green to brown powder or liquid",
+      "standardisation": "Carnosic acid 5–20%",
+      "solubility": "Oil-soluble; water-dispersible grades available",
+      "applications": [
+        "Antioxidant for oils and fats",
+        "Meat products",
+        "Snacks"
+      ]
+    },
+    {
+      "name": "Capsicum Oleoresin – Water-soluble",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Capsicum annuum / Capsicum frutescens",
+      "plantPart": "Dried fruits (chillies)",
+      "extractionMethod": "Oleoresin emulsified with food-grade emulsifiers",
+      "standardisation": "Standardised on capsaicinoids (SHU)",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Hot sauces",
+        "Beverages",
+        "Brines and marinades"
+      ]
+    },
+    {
+      "name": "Paprika Oleoresin – Water-dispersible",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Capsicum annuum",
+      "plantPart": "Dried fruits",
+      "extractionMethod": "Oleoresin emulsified with food-grade emulsifiers",
+      "standardisation": "Standardised on colour value (CU)",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Brines and marinades",
+        "Beverages",
+        "Dairy products"
+      ]
+    },
+    {
+      "name": "Spray-dried Black Pepper Extract",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Dried fruits (berries)",
+      "extractionMethod": "Oleoresin encapsulated by spray drying",
+      "appearance": "Free-flowing powder",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Dry seasonings",
+        "Instant soups",
+        "Snack coatings"
+      ]
+    },
+    {
+      "name": "Spray-dried Ginger Extract",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Zingiber officinale",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Oleoresin encapsulated by spray drying",
+      "appearance": "Free-flowing powder",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Instant beverages and tea premixes",
+        "Dry seasonings",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Spray-dried Cardamom Extract",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Elettaria cardamomum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Oleoresin encapsulated by spray drying",
+      "appearance": "Free-flowing powder",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Tea and coffee premixes",
+        "Dairy desserts",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Spray-dried Cinnamon Extract",
+      "group": "Water-soluble & encapsulated",
+      "botanicalName": "Cinnamomum verum",
+      "plantPart": "Bark",
+      "extractionMethod": "Oleoresin encapsulated by spray drying",
+      "appearance": "Free-flowing powder",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Bakery mixes",
+        "Beverage premixes",
+        "Cereals"
+      ]
+    },
+    {
+      "name": "Dispersed Spices (on Salt / Dextrose)",
+      "group": "Water-soluble & encapsulated",
+      "extractionMethod": "Oleoresins and essential oils plated on a carrier",
+      "appearance": "Free-flowing powder",
+      "solubility": "Oil-soluble",
+      "forms": "Salt, dextrose or maltodextrin base",
+      "applications": [
+        "Meat processing",
+        "Snack seasonings",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Liquid Spice Emulsions",
+      "group": "Water-soluble & encapsulated",
+      "extractionMethod": "Oleoresins emulsified with food-grade emulsifiers",
+      "appearance": "Liquid emulsion",
+      "solubility": "Water-soluble / dispersible",
+      "applications": [
+        "Brines and marinades",
+        "Sauces",
+        "Beverages"
+      ]
+    }
+  ]
+}

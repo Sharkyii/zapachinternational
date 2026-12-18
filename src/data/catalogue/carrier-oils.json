@@ -1,1 +1,484 @@
-{"category":"carrier-oils","products":[]}
+{
+  "category": "carrier-oils",
+  "products": [
+    {
+      "name": "Sweet Almond Oil",
+      "group": "Nut & kernel oils",
+      "popular": true,
+      "botanicalName": "Prunus amygdalus var. dulcis",
+      "plantPart": "Kernels",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "casNo": "8007-69-0",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Massage oils",
+        "Skin care",
+        "Hair care",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Apricot Kernel Oil",
+      "group": "Nut & kernel oils",
+      "popular": true,
+      "botanicalName": "Prunus armeniaca",
+      "plantPart": "Kernels",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "casNo": "72869-69-3",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Massage oils",
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Walnut Oil",
+      "group": "Nut & kernel oils",
+      "botanicalName": "Juglans regia",
+      "plantPart": "Nuts",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "casNo": "8024-09-7",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Skin care",
+        "Food"
+      ]
+    },
+    {
+      "name": "Macadamia Oil",
+      "group": "Nut & kernel oils",
+      "botanicalName": "Macadamia integrifolia",
+      "plantPart": "Nuts",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics",
+        "Massage oils"
+      ]
+    },
+    {
+      "name": "Argan Oil",
+      "group": "Nut & kernel oils",
+      "popular": true,
+      "botanicalName": "Argania spinosa",
+      "plantPart": "Kernels",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "casNo": "223747-87-1",
+      "appearance": "Golden-yellow liquid",
+      "applications": [
+        "Hair care",
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Virgin Coconut Oil",
+      "group": "Nut & kernel oils",
+      "popular": true,
+      "botanicalName": "Cocos nucifera",
+      "plantPart": "Fresh coconut kernel",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8001-31-8",
+      "appearance": "Colourless liquid above about 24 °C; white solid below",
+      "applications": [
+        "Hair care",
+        "Skin care",
+        "Food",
+        "Massage oils"
+      ]
+    },
+    {
+      "name": "Fractionated Coconut Oil (MCT)",
+      "group": "Nut & kernel oils",
+      "popular": true,
+      "botanicalName": "Cocos nucifera",
+      "plantPart": "Coconut kernel",
+      "extractionMethod": "Fractionation of coconut oil",
+      "origin": "India / imported",
+      "casNo": "73398-61-5",
+      "appearance": "Clear, colourless, near-odourless liquid",
+      "applications": [
+        "Aromatherapy carrier",
+        "Cosmetics",
+        "Flavour carrier"
+      ]
+    },
+    {
+      "name": "Sesame Oil",
+      "group": "Seed oils",
+      "popular": true,
+      "botanicalName": "Sesamum indicum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8008-74-0",
+      "appearance": "Pale to golden-yellow liquid",
+      "applications": [
+        "Ayurvedic massage",
+        "Massage oils",
+        "Food",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Grapeseed Oil",
+      "group": "Seed oils",
+      "botanicalName": "Vitis vinifera",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed / refined",
+      "origin": "Imported",
+      "casNo": "8024-22-4",
+      "appearance": "Pale yellow to greenish liquid",
+      "applications": [
+        "Massage oils",
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Sunflower Oil",
+      "group": "Seed oils",
+      "botanicalName": "Helianthus annuus",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed / refined",
+      "origin": "India / imported",
+      "casNo": "8001-21-6",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Cosmetics",
+        "Soaps & detergents",
+        "Food"
+      ]
+    },
+    {
+      "name": "Safflower Oil",
+      "group": "Seed oils",
+      "botanicalName": "Carthamus tinctorius",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed / refined",
+      "origin": "India",
+      "casNo": "8001-23-8",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics",
+        "Food"
+      ]
+    },
+    {
+      "name": "Mustard Oil (Kachi Ghani)",
+      "group": "Seed oils",
+      "botanicalName": "Brassica juncea",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed (kachi ghani)",
+      "origin": "India",
+      "appearance": "Amber-yellow liquid with pungent odour",
+      "applications": [
+        "Massage",
+        "Hair care",
+        "Food"
+      ]
+    },
+    {
+      "name": "Pumpkin Seed Oil",
+      "group": "Seed oils",
+      "botanicalName": "Cucurbita pepo",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "appearance": "Dark green to reddish-brown liquid",
+      "applications": [
+        "Nutraceuticals",
+        "Hair care",
+        "Skin care"
+      ]
+    },
+    {
+      "name": "Flaxseed Oil (Linseed)",
+      "group": "Seed oils",
+      "botanicalName": "Linum usitatissimum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8001-26-1",
+      "appearance": "Golden-yellow liquid",
+      "applications": [
+        "Nutraceuticals",
+        "Skin care",
+        "Industrial uses"
+      ]
+    },
+    {
+      "name": "Hemp Seed Oil",
+      "group": "Seed oils",
+      "botanicalName": "Cannabis sativa",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "appearance": "Green liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Evening Primrose Oil",
+      "group": "Seed oils",
+      "botanicalName": "Oenothera biennis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "casNo": "90028-66-3",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Nutraceuticals",
+        "Skin care"
+      ]
+    },
+    {
+      "name": "Wheat Germ Oil",
+      "group": "Seed oils",
+      "botanicalName": "Triticum aestivum",
+      "plantPart": "Wheat germ",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8006-95-9",
+      "appearance": "Golden to orange-brown liquid",
+      "applications": [
+        "Skin care",
+        "Hair care",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Jojoba Oil",
+      "group": "Seed oils",
+      "popular": true,
+      "botanicalName": "Simmondsia chinensis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "casNo": "61789-91-1",
+      "appearance": "Golden-yellow liquid wax (refined: colourless)",
+      "applications": [
+        "Skin care",
+        "Hair care",
+        "Cosmetics",
+        "Massage oils"
+      ]
+    },
+    {
+      "name": "Rosehip Seed Oil",
+      "group": "Seed oils",
+      "botanicalName": "Rosa canina",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "appearance": "Golden to reddish-orange liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Pomegranate Seed Oil",
+      "group": "Seed oils",
+      "botanicalName": "Punica granatum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Moringa Oil",
+      "group": "Seed oils",
+      "botanicalName": "Moringa oleifera",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Skin care",
+        "Hair care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Avocado Oil",
+      "group": "Fruit oils",
+      "botanicalName": "Persea americana",
+      "plantPart": "Fruit pulp",
+      "extractionMethod": "Cold pressed",
+      "origin": "Imported",
+      "casNo": "8024-32-6",
+      "appearance": "Green to yellow-green liquid",
+      "applications": [
+        "Skin care",
+        "Hair care",
+        "Massage oils"
+      ]
+    },
+    {
+      "name": "Olive Oil",
+      "group": "Fruit oils",
+      "botanicalName": "Olea europaea",
+      "plantPart": "Fruit",
+      "extractionMethod": "Cold pressed (virgin) / refined",
+      "origin": "Imported",
+      "casNo": "8001-25-0",
+      "appearance": "Golden to greenish-yellow liquid",
+      "applications": [
+        "Soaps & detergents",
+        "Massage oils",
+        "Skin care",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Sea Buckthorn Oil",
+      "group": "Fruit oils",
+      "botanicalName": "Hippophae rhamnoides",
+      "plantPart": "Berries (fruit & seeds)",
+      "extractionMethod": "Cold pressed / CO2 extraction",
+      "origin": "Imported",
+      "appearance": "Deep orange to red liquid",
+      "applications": [
+        "Skin care",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Black Seed Oil (Kalonji)",
+      "group": "Specialty & Ayurvedic oils",
+      "popular": true,
+      "botanicalName": "Nigella sativa",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "appearance": "Amber to dark brown liquid",
+      "applications": [
+        "Nutraceuticals",
+        "Hair care",
+        "Skin care"
+      ]
+    },
+    {
+      "name": "Neem Oil",
+      "group": "Specialty & Ayurvedic oils",
+      "popular": true,
+      "botanicalName": "Azadirachta indica",
+      "plantPart": "Seed kernels",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8002-65-1",
+      "appearance": "Yellow-brown to dark brown liquid; strong odour; solidifies when cool",
+      "applications": [
+        "Hair care",
+        "Soaps & detergents",
+        "Agriculture (botanical)"
+      ]
+    },
+    {
+      "name": "Karanja Oil",
+      "group": "Specialty & Ayurvedic oils",
+      "botanicalName": "Pongamia pinnata (syn. Millettia pinnata)",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "appearance": "Yellow to reddish-brown liquid",
+      "applications": [
+        "Skin care",
+        "Hair care",
+        "Agriculture (botanical)"
+      ]
+    },
+    {
+      "name": "Tamanu Oil",
+      "group": "Specialty & Ayurvedic oils",
+      "botanicalName": "Calophyllum inophyllum",
+      "plantPart": "Seed kernels",
+      "extractionMethod": "Cold pressed",
+      "origin": "India / imported",
+      "appearance": "Dark green viscous liquid",
+      "applications": [
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Castor Oil (Cold Pressed)",
+      "group": "Castor oils & derivatives",
+      "popular": true,
+      "botanicalName": "Ricinus communis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cold pressed",
+      "origin": "India",
+      "casNo": "8001-79-4",
+      "appearance": "Pale yellow viscous liquid",
+      "applications": [
+        "Hair care",
+        "Skin care",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Castor Oil (BP / IP Grade)",
+      "group": "Castor oils & derivatives",
+      "popular": true,
+      "botanicalName": "Ricinus communis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Pressed and refined to pharmacopoeia grade",
+      "origin": "India",
+      "casNo": "8001-79-4",
+      "appearance": "Colourless to pale yellow viscous liquid",
+      "applications": [
+        "Pharmaceuticals",
+        "Cosmetics",
+        "Laxative formulations"
+      ]
+    },
+    {
+      "name": "Castor Oil (First Special Grade)",
+      "group": "Castor oils & derivatives",
+      "botanicalName": "Ricinus communis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Expeller pressed and refined",
+      "origin": "India",
+      "casNo": "8001-79-4",
+      "appearance": "Pale yellow viscous liquid",
+      "applications": [
+        "Industrial uses",
+        "Lubricants",
+        "Cosmetics"
+      ]
+    },
+    {
+      "name": "Hydrogenated Castor Oil (HCO)",
+      "group": "Castor oils & derivatives",
+      "botanicalName": "Ricinus communis",
+      "plantPart": "Seeds",
+      "extractionMethod": "Hydrogenation of refined castor oil",
+      "origin": "India",
+      "casNo": "8001-78-3",
+      "appearance": "White to off-white flakes or powder",
+      "applications": [
+        "Greases & lubricants",
+        "Cosmetics",
+        "Coatings"
+      ]
+    }
+  ]
+}

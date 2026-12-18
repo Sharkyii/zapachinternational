@@ -42,7 +42,7 @@ export default function AboutUs() {
         title={`About ${SITE.name}`}
         intro={`${SITE.businessType} of essential oils, oleoresins and aroma ingredients, serving industry since ${SITE.established}.`}
         breadcrumbs={[{ name: 'About Us' }]}
-        photo="field-sunset"
+        photo="spice-flatlay"
       />
 
       <section className="section overflow-hidden">

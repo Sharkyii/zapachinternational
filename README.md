@@ -24,7 +24,7 @@ npm run deploy     # build and deploy to Cloudflare (needs `npx wrangler login` 
 | **Product catalogue**: names, botanical names, specifications (no prices) | `src/data/catalogue/*.json` |
 | Photographs (licence and source of each) | `src/config/photos.ts` and `public/images/photos/` |
 | Colours and fonts | `tailwind.config.js` and `src/styles/globals.css` |
-| Chat assistant instructions | `src/pages/api/chatbot.ts` |
+| Chat assistant instructions | `src/pages/api/chatbot.ts` (product look-up, incl. Hindi/Gujarati names: `src/lib/productMatch.ts`) |
 | Enquiry e-mails | `src/lib/inquiry.ts` |
 
 ### Product catalogue
@@ -80,3 +80,5 @@ Every enquiry gets a reference number such as `ZI-261216-A0539D`.
 
 - **To the company:** the full details go to `NOTIFY_EMAIL`. Pressing Reply answers the buyer directly.
 - **To the buyer:** a formal confirmation is sent to them.
+
+**Before Brevo is set up.** If neither `BREVO_API_KEY` nor the Google Sheet (`GOOGLE_SHEET_ID` + `GOOGLE_APPS_SCRIPT_URL`) is configured, enquiries cannot be delivered: the form tells the visitor to call, e-mail or WhatsApp instead, and the full enquiry is written to the Worker logs (Cloudflare → Workers → zapachinternational → Logs, search for `LEAD NOT DELIVERED`). With only the sheet configured, enquiries are saved there and the buyer is not told that a confirmation e-mail was sent.

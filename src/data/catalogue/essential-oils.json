@@ -1,1 +1,1852 @@
-{"category":"essential-oils","products":[]}
+{
+  "category": "essential-oils",
+  "products": [
+    {
+      "name": "Mentha Arvensis Oil (Cornmint)",
+      "group": "Mint oils",
+      "popular": true,
+      "botanicalName": "Mentha arvensis",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "68917-18-0",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Menthol production",
+        "Pharmaceuticals",
+        "Oral care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Dementholised Mint Oil (DMO)",
+      "group": "Mint oils",
+      "botanicalName": "Mentha arvensis",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation, dementholised after menthol crystallisation",
+      "origin": "India",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Oral care",
+        "Confectionery",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Peppermint Oil",
+      "group": "Mint oils",
+      "popular": true,
+      "botanicalName": "Mentha × piperita",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8006-90-4",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Oral care",
+        "Confectionery",
+        "Pharmaceuticals",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Spearmint Oil",
+      "group": "Mint oils",
+      "popular": true,
+      "botanicalName": "Mentha spicata",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8008-79-5",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Chewing gum",
+        "Oral care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Bergamot Mint Oil (Mentha Citrata)",
+      "group": "Mint oils",
+      "botanicalName": "Mentha × piperita var. citrata",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Personal care",
+        "Linalyl acetate source"
+      ]
+    },
+    {
+      "name": "Lemon Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus limon",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "Imported",
+      "casNo": "8008-56-8",
+      "appearance": "Pale yellow to greenish-yellow liquid",
+      "applications": [
+        "Flavours",
+        "Beverages",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Sweet Orange Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus sinensis",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "India / imported",
+      "casNo": "8008-57-9",
+      "appearance": "Yellow to orange liquid",
+      "applications": [
+        "Beverages",
+        "Flavours",
+        "Household care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Bitter Orange Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus aurantium",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "Imported",
+      "appearance": "Yellow to brownish-yellow liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Bergamot Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus bergamia",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "Imported",
+      "casNo": "8007-75-8",
+      "appearance": "Greenish-yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Tea flavouring",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Grapefruit Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus × paradisi",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "Imported",
+      "casNo": "8016-20-4",
+      "appearance": "Yellow to orange-yellow liquid",
+      "applications": [
+        "Beverages",
+        "Flavours",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Lime Oil (Distilled)",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus aurantiifolia",
+      "plantPart": "Whole fruit / peel",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8008-26-2",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Cola & soft drinks",
+        "Flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Mandarin Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus reticulata",
+      "plantPart": "Fruit peel",
+      "extractionMethod": "Cold pressed (expression)",
+      "origin": "Imported",
+      "casNo": "8008-31-9",
+      "appearance": "Yellow-orange to reddish-orange liquid",
+      "applications": [
+        "Beverages",
+        "Flavours",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Petitgrain Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus aurantium",
+      "plantPart": "Leaves & twigs",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8014-17-3",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Personal care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Kaffir Lime Leaf Oil",
+      "group": "Citrus oils",
+      "botanicalName": "Citrus hystrix",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Savoury flavours",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Cardamom Oil",
+      "group": "Spice oils",
+      "botanicalName": "Elettaria cardamomum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8000-66-6",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Beverages",
+        "Spice blends & seasonings",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Large Cardamom Oil",
+      "group": "Spice oils",
+      "botanicalName": "Amomum subulatum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Clove Bud Oil",
+      "group": "Spice oils",
+      "botanicalName": "Syzygium aromaticum",
+      "plantPart": "Flower buds",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8000-34-8",
+      "appearance": "Pale yellow to brown liquid",
+      "applications": [
+        "Oral care",
+        "Pharmaceuticals",
+        "Flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Clove Leaf Oil",
+      "group": "Spice oils",
+      "popular": true,
+      "botanicalName": "Syzygium aromaticum",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8015-97-2",
+      "appearance": "Yellow to brown liquid",
+      "applications": [
+        "Eugenol production",
+        "Pharmaceuticals",
+        "Oral care",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Black Pepper Oil",
+      "group": "Spice oils",
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Fruits (berries)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8006-82-4",
+      "appearance": "Colourless to pale greenish-yellow liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Flavours",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Nutmeg Oil",
+      "group": "Spice oils",
+      "botanicalName": "Myristica fragrans",
+      "plantPart": "Seeds (kernels)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8008-45-5",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Beverages",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Mace Oil",
+      "group": "Spice oils",
+      "botanicalName": "Myristica fragrans",
+      "plantPart": "Aril",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8007-12-3",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Ginger Oil",
+      "group": "Spice oils",
+      "botanicalName": "Zingiber officinale",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8007-08-7",
+      "appearance": "Pale yellow to amber liquid",
+      "applications": [
+        "Beverages",
+        "Flavours",
+        "Aromatherapy",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Turmeric Oil",
+      "group": "Spice oils",
+      "botanicalName": "Curcuma longa",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8024-37-1",
+      "appearance": "Pale yellow to orange-yellow liquid",
+      "applications": [
+        "Personal care",
+        "Pharmaceuticals",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Cinnamon Bark Oil",
+      "group": "Spice oils",
+      "botanicalName": "Cinnamomum verum",
+      "plantPart": "Bark",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-91-6",
+      "appearance": "Yellow to reddish-brown liquid",
+      "applications": [
+        "Flavours",
+        "Beverages",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Cinnamon Leaf Oil",
+      "group": "Spice oils",
+      "botanicalName": "Cinnamomum verum",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-91-6",
+      "appearance": "Yellow to brown liquid",
+      "applications": [
+        "Fragrances",
+        "Flavours",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Cassia Oil",
+      "group": "Spice oils",
+      "botanicalName": "Cinnamomum cassia",
+      "plantPart": "Leaves & twigs",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8007-80-5",
+      "appearance": "Yellow to brown liquid",
+      "applications": [
+        "Cola & soft drinks",
+        "Flavours",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Star Anise Oil",
+      "group": "Spice oils",
+      "botanicalName": "Illicium verum",
+      "plantPart": "Fruits",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Colourless to pale yellow liquid; may solidify when cool",
+      "applications": [
+        "Liqueurs",
+        "Confectionery",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Pimento Berry Oil (Allspice)",
+      "group": "Spice oils",
+      "botanicalName": "Pimenta dioica",
+      "plantPart": "Berries",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8006-77-7",
+      "appearance": "Pale yellow to brownish liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Galangal Oil",
+      "group": "Spice oils",
+      "botanicalName": "Alpinia galanga",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Garlic Oil",
+      "group": "Spice oils",
+      "botanicalName": "Allium sativum",
+      "plantPart": "Bulbs",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8000-78-0",
+      "appearance": "Yellow to reddish-brown liquid",
+      "applications": [
+        "Savoury flavours",
+        "Spice blends & seasonings",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Onion Oil",
+      "group": "Spice oils",
+      "botanicalName": "Allium cepa",
+      "plantPart": "Bulbs",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8002-72-0",
+      "appearance": "Amber to brown liquid",
+      "applications": [
+        "Savoury flavours",
+        "Spice blends & seasonings"
+      ]
+    },
+    {
+      "name": "Mustard Essential Oil",
+      "group": "Spice oils",
+      "botanicalName": "Brassica juncea",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation (after enzymatic hydrolysis)",
+      "origin": "India",
+      "casNo": "8007-40-7",
+      "appearance": "Colourless to pale yellow pungent liquid",
+      "applications": [
+        "Savoury flavours",
+        "Spice blends & seasonings",
+        "Pickles"
+      ]
+    },
+    {
+      "name": "Ajwain Oil",
+      "group": "Seed & berry oils",
+      "popular": true,
+      "botanicalName": "Trachyspermum ammi",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8001-99-8",
+      "appearance": "Colourless to pale brownish-yellow liquid",
+      "applications": [
+        "Thymol production",
+        "Pharmaceuticals",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Dill Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Anethum graveolens",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8006-75-5",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Pickles",
+        "Flavours",
+        "Carvone source"
+      ]
+    },
+    {
+      "name": "Celery Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Apium graveolens",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8015-90-5",
+      "appearance": "Pale yellow to orange-brown liquid",
+      "applications": [
+        "Savoury flavours",
+        "Spice blends & seasonings",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Cumin Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Cuminum cyminum",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8014-13-9",
+      "appearance": "Pale yellow to brown liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Savoury flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Coriander Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Coriandrum sativum",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8008-52-4",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances",
+        "Liqueurs"
+      ]
+    },
+    {
+      "name": "Fennel Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Foeniculum vulgare",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8006-84-6",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Confectionery",
+        "Oral care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Aniseed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Pimpinella anisum",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8007-70-3",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Liqueurs",
+        "Confectionery",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Caraway Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Carum carvi",
+      "plantPart": "Seeds (fruits)",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-42-8",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Bakery",
+        "Flavours",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Carrot Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Daucus carota",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8015-88-1",
+      "appearance": "Yellow to amber liquid",
+      "applications": [
+        "Personal care",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Parsley Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Petroselinum crispum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-68-8",
+      "appearance": "Yellow to light brown liquid",
+      "applications": [
+        "Savoury flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Ambrette Seed Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Abelmoschus moschatus",
+      "plantPart": "Seeds",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow to amber liquid",
+      "applications": [
+        "Perfumery",
+        "Fragrances",
+        "Fixative"
+      ]
+    },
+    {
+      "name": "Juniper Berry Oil",
+      "group": "Seed & berry oils",
+      "botanicalName": "Juniperus communis",
+      "plantPart": "Berries",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8002-68-4",
+      "appearance": "Colourless to pale yellow-green liquid",
+      "applications": [
+        "Gin & spirits",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Litsea Cubeba Oil (May Chang)",
+      "group": "Seed & berry oils",
+      "botanicalName": "Litsea cubeba",
+      "plantPart": "Fruits",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "68855-99-2",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Citral source",
+        "Fragrances",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Basil Oil",
+      "group": "Herb & leaf oils",
+      "popular": true,
+      "botanicalName": "Ocimum basilicum",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8015-73-4",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Tulsi Oil (Holy Basil)",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Ocimum tenuiflorum (syn. O. sanctum)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow to yellow liquid",
+      "applications": [
+        "Ayurvedic formulations",
+        "Personal care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Eucalyptus Oil",
+      "group": "Herb & leaf oils",
+      "popular": true,
+      "botanicalName": "Eucalyptus globulus",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8000-48-4",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Pharmaceuticals",
+        "Inhalants & balms",
+        "Aromatherapy",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Eucalyptus Citriodora Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Corymbia citriodora (syn. Eucalyptus citriodora)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Insect repellents",
+        "Fragrances",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Tea Tree Oil",
+      "group": "Herb & leaf oils",
+      "popular": true,
+      "botanicalName": "Melaleuca alternifolia",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "68647-73-4",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Personal care",
+        "Skin & hair care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Cajeput Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Melaleuca cajuputi",
+      "plantPart": "Leaves & twigs",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8008-98-8",
+      "appearance": "Pale yellow-green liquid",
+      "applications": [
+        "Pharmaceuticals",
+        "Balms",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Rosemary Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Salvia rosmarinus (syn. Rosmarinus officinalis)",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-25-7",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Hair care",
+        "Personal care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Thyme Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Thymus vulgaris",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8007-46-3",
+      "appearance": "Pale yellow to reddish-brown liquid",
+      "applications": [
+        "Oral care",
+        "Flavours",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Oregano Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Origanum vulgare",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8007-11-2",
+      "appearance": "Yellow to brownish liquid",
+      "applications": [
+        "Flavours",
+        "Nutraceuticals",
+        "Animal feed"
+      ]
+    },
+    {
+      "name": "Marjoram Oil (Sweet)",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Origanum majorana",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-01-8",
+      "appearance": "Pale yellow to amber liquid",
+      "applications": [
+        "Savoury flavours",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Clary Sage Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Salvia sclarea",
+      "plantPart": "Flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-63-5",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Perfumery",
+        "Aromatherapy",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Sage Oil (Dalmatian)",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Salvia officinalis",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8022-56-8",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Savoury flavours",
+        "Oral care"
+      ]
+    },
+    {
+      "name": "Geranium Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Pelargonium graveolens",
+      "plantPart": "Leaves & stems",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8000-46-2",
+      "appearance": "Amber-yellow to greenish liquid",
+      "applications": [
+        "Perfumery",
+        "Personal care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Patchouli Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Pogostemon cablin",
+      "plantPart": "Dried leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8014-09-3",
+      "appearance": "Amber to dark brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Incense",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Curry Leaf Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Murraya koenigii",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Savoury flavours",
+        "Spice blends & seasonings",
+        "Hair care"
+      ]
+    },
+    {
+      "name": "Tejpat Oil (Indian Bay Leaf)",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Cinnamomum tamala",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow to brownish liquid",
+      "applications": [
+        "Spice blends & seasonings",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Bay Oil (West Indian)",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Pimenta racemosa",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8006-78-8",
+      "appearance": "Yellow to brown liquid",
+      "applications": [
+        "Hair care",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Wintergreen Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Gaultheria fragrantissima",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Pain-relief balms",
+        "Oral care",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Davana Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Artemisia pallens",
+      "plantPart": "Aerial parts (flowering herb)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8016-03-3",
+      "appearance": "Yellowish-brown to orange viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Flavours",
+        "Tobacco flavours"
+      ]
+    },
+    {
+      "name": "Dill Weed Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Anethum graveolens",
+      "plantPart": "Aerial parts",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Pickles",
+        "Savoury flavours"
+      ]
+    },
+    {
+      "name": "Hyssop Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Hyssopus officinalis",
+      "plantPart": "Leaves & flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8006-83-5",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Liqueurs",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Pine Needle Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Pinus sylvestris",
+      "plantPart": "Needles & twigs",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Household care",
+        "Bath products",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Cypress Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Cupressus sempervirens",
+      "plantPart": "Leaves & twigs",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8013-86-3",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Tarragon Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Artemisia dracunculus",
+      "plantPart": "Aerial parts",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-88-4",
+      "appearance": "Pale yellow to amber liquid",
+      "applications": [
+        "Savoury flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Ravintsara Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Cinnamomum camphora (cineole chemotype)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Aromatherapy",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Tagetes Oil",
+      "group": "Herb & leaf oils",
+      "botanicalName": "Tagetes minuta",
+      "plantPart": "Aerial parts (flowering herb)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Yellow to dark orange liquid",
+      "applications": [
+        "Fragrances",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Lemongrass Oil (East Indian)",
+      "group": "Grass oils",
+      "popular": true,
+      "botanicalName": "Cymbopogon flexuosus",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8007-02-1",
+      "appearance": "Yellow to amber liquid",
+      "applications": [
+        "Citral source",
+        "Soaps & detergents",
+        "Fragrances",
+        "Insect repellents"
+      ]
+    },
+    {
+      "name": "Lemongrass Oil (West Indian)",
+      "group": "Grass oils",
+      "botanicalName": "Cymbopogon citratus",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8007-02-1",
+      "appearance": "Yellow to amber liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Palmarosa Oil",
+      "group": "Grass oils",
+      "popular": true,
+      "botanicalName": "Cymbopogon martini var. motia",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8014-19-5",
+      "appearance": "Pale yellow to olive-yellow liquid",
+      "applications": [
+        "Geraniol source",
+        "Perfumery",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Gingergrass Oil",
+      "group": "Grass oils",
+      "botanicalName": "Cymbopogon martini var. sofia",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow to brown liquid",
+      "applications": [
+        "Fragrances",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Citronella Oil (Java)",
+      "group": "Grass oils",
+      "popular": true,
+      "botanicalName": "Cymbopogon winterianus",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8000-29-1",
+      "appearance": "Pale yellow to yellow liquid",
+      "applications": [
+        "Insect repellents",
+        "Soaps & detergents",
+        "Household care"
+      ]
+    },
+    {
+      "name": "Citronella Oil (Ceylon)",
+      "group": "Grass oils",
+      "botanicalName": "Cymbopogon nardus",
+      "plantPart": "Leaves (grass)",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-29-1",
+      "appearance": "Yellow to brownish liquid",
+      "applications": [
+        "Insect repellents",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Vetiver Oil (Khus)",
+      "group": "Wood & root oils",
+      "popular": true,
+      "botanicalName": "Chrysopogon zizanioides (syn. Vetiveria zizanioides)",
+      "plantPart": "Roots",
+      "extractionMethod": "Steam distillation (hydro-distillation)",
+      "origin": "India / imported",
+      "casNo": "8016-96-4",
+      "appearance": "Amber to dark brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Attars",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Cedarwood Oil (Virginian)",
+      "group": "Wood & root oils",
+      "botanicalName": "Juniperus virginiana",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-27-9",
+      "appearance": "Colourless to pale yellow viscous liquid",
+      "applications": [
+        "Fragrances",
+        "Soaps & detergents",
+        "Insect repellents"
+      ]
+    },
+    {
+      "name": "Cedarwood Oil (Himalayan)",
+      "group": "Wood & root oils",
+      "botanicalName": "Cedrus deodara",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Yellow to brownish liquid",
+      "applications": [
+        "Fragrances",
+        "Hair care",
+        "Insect repellents"
+      ]
+    },
+    {
+      "name": "Cedarwood Oil (Atlas)",
+      "group": "Wood & root oils",
+      "botanicalName": "Cedrus atlantica",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Yellow to amber liquid",
+      "applications": [
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Sandalwood Oil (East Indian)",
+      "group": "Wood & root oils",
+      "botanicalName": "Santalum album",
+      "plantPart": "Heartwood",
+      "extractionMethod": "Steam distillation",
+      "origin": "India / imported",
+      "casNo": "8006-87-9",
+      "appearance": "Pale yellow viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Attars",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Sandalwood Oil (Australian)",
+      "group": "Wood & root oils",
+      "botanicalName": "Santalum spicatum",
+      "plantPart": "Heartwood",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Pale yellow viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Amyris Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Amyris balsamifera",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-65-4",
+      "appearance": "Pale yellow viscous liquid",
+      "applications": [
+        "Fixative",
+        "Fragrances",
+        "Soaps & detergents"
+      ]
+    },
+    {
+      "name": "Ho Wood Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Cinnamomum camphora (linalool chemotype)",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Natural linalool source",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "White Camphor Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Cinnamomum camphora",
+      "plantPart": "Wood",
+      "extractionMethod": "Steam distillation (rectified)",
+      "origin": "Imported",
+      "casNo": "8008-51-3",
+      "appearance": "Colourless liquid",
+      "applications": [
+        "Balms",
+        "Insect repellents",
+        "Household care"
+      ]
+    },
+    {
+      "name": "Nagarmotha Oil (Cypriol)",
+      "group": "Wood & root oils",
+      "botanicalName": "Cyperus scariosus",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Yellowish-brown to dark brown liquid",
+      "applications": [
+        "Perfumery",
+        "Attars",
+        "Incense"
+      ]
+    },
+    {
+      "name": "Angelica Root Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Angelica archangelica",
+      "plantPart": "Roots",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-64-3",
+      "appearance": "Pale yellow to amber liquid",
+      "applications": [
+        "Liqueurs",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Valerian Root Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Valeriana officinalis",
+      "plantPart": "Roots",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8008-88-6",
+      "appearance": "Yellowish-green to brown liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Kapur Kachri Oil",
+      "group": "Wood & root oils",
+      "botanicalName": "Hedychium spicatum",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Ayurvedic formulations",
+        "Fragrances",
+        "Hair care"
+      ]
+    },
+    {
+      "name": "Jasmine Absolute (Grandiflorum)",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Jasminum grandiflorum",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India",
+      "casNo": "8022-96-6",
+      "appearance": "Orange-brown to brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Attars"
+      ]
+    },
+    {
+      "name": "Jasmine Sambac Absolute (Mogra)",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Jasminum sambac",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India",
+      "appearance": "Orange-brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Attars"
+      ]
+    },
+    {
+      "name": "Rose Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Rosa × damascena",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation (hydro-distillation)",
+      "origin": "India / imported",
+      "casNo": "8007-01-0",
+      "appearance": "Pale yellow liquid; may congeal when cool",
+      "applications": [
+        "Perfumery",
+        "Personal care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Rose Absolute",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Rosa × damascena",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India / imported",
+      "appearance": "Orange-red to reddish-brown liquid",
+      "applications": [
+        "Perfumery",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Tuberose Absolute",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Polianthes tuberosa",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India",
+      "appearance": "Orange-brown to dark brown viscous liquid",
+      "applications": [
+        "Perfumery"
+      ]
+    },
+    {
+      "name": "Champaca Absolute",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Magnolia champaca (syn. Michelia champaca)",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India",
+      "appearance": "Orange-brown to dark brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Attars"
+      ]
+    },
+    {
+      "name": "Kewda Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Pandanus odorifer (syn. P. odoratissimus)",
+      "plantPart": "Male inflorescences",
+      "extractionMethod": "Steam distillation (hydro-distillation)",
+      "origin": "India",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Kewda water & attars",
+        "Flavours",
+        "Perfumery"
+      ]
+    },
+    {
+      "name": "Lotus Absolute",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Nelumbo nucifera",
+      "plantPart": "Flowers",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "India",
+      "applications": [
+        "Perfumery"
+      ]
+    },
+    {
+      "name": "Lavender Oil",
+      "group": "Floral oils & absolutes",
+      "popular": true,
+      "botanicalName": "Lavandula angustifolia",
+      "plantPart": "Flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8000-28-0",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Aromatherapy",
+        "Personal care",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Lavandin Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Lavandula × intermedia",
+      "plantPart": "Flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8022-15-9",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Soaps & detergents",
+        "Household care",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Spike Lavender Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Lavandula latifolia",
+      "plantPart": "Flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-78-2",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Ylang Ylang Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Cananga odorata",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8006-81-3",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Perfumery",
+        "Personal care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Cananga Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Cananga odorata",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "68606-83-7",
+      "appearance": "Yellow to greenish-yellow liquid",
+      "applications": [
+        "Soaps & detergents",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Neroli Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Citrus aurantium",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-38-4",
+      "appearance": "Pale yellow liquid; darkens with age",
+      "applications": [
+        "Perfumery",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Chamomile Oil (German)",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Matricaria chamomilla",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8002-66-2",
+      "appearance": "Deep blue liquid",
+      "applications": [
+        "Personal care",
+        "Skin care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Chamomile Oil (Roman)",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Chamaemelum nobile",
+      "plantPart": "Flowers",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8015-92-7",
+      "appearance": "Pale blue to pale yellow liquid",
+      "applications": [
+        "Aromatherapy",
+        "Personal care",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Helichrysum Oil",
+      "group": "Floral oils & absolutes",
+      "botanicalName": "Helichrysum italicum",
+      "plantPart": "Flowering tops",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "appearance": "Pale yellow to reddish liquid",
+      "applications": [
+        "Skin care",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Frankincense Oil (Olibanum)",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Boswellia sacra (syn. B. carterii)",
+      "plantPart": "Gum resin",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-36-2",
+      "appearance": "Pale yellow to pale greenish liquid",
+      "applications": [
+        "Fragrances",
+        "Aromatherapy",
+        "Incense"
+      ]
+    },
+    {
+      "name": "Indian Frankincense Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Boswellia serrata",
+      "plantPart": "Gum resin",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Ayurvedic formulations"
+      ]
+    },
+    {
+      "name": "Myrrh Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Commiphora myrrha",
+      "plantPart": "Gum resin",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8016-37-3",
+      "appearance": "Yellow to amber viscous liquid",
+      "applications": [
+        "Oral care",
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Galbanum Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Ferula gummosa",
+      "plantPart": "Gum resin",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8023-91-4",
+      "appearance": "Colourless to olive-yellow liquid",
+      "applications": [
+        "Perfumery"
+      ]
+    },
+    {
+      "name": "Elemi Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Canarium luzonicum",
+      "plantPart": "Resin",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8023-89-0",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Aromatherapy"
+      ]
+    },
+    {
+      "name": "Benzoin Resinoid",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Styrax tonkinensis",
+      "plantPart": "Resin",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "Imported",
+      "casNo": "9000-05-9",
+      "appearance": "Reddish-brown viscous liquid",
+      "applications": [
+        "Fixative",
+        "Fragrances",
+        "Incense"
+      ]
+    },
+    {
+      "name": "Copaiba Balsam Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Copaifera spp.",
+      "plantPart": "Oleoresin",
+      "extractionMethod": "Steam distillation",
+      "origin": "Imported",
+      "casNo": "8001-61-4",
+      "appearance": "Pale yellow to golden liquid",
+      "applications": [
+        "Fixative",
+        "Fragrances",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Peru Balsam",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Myroxylon balsamum var. pereirae",
+      "plantPart": "Balsam (trunk exudate)",
+      "extractionMethod": "Natural exudate, purified",
+      "origin": "Imported",
+      "casNo": "8007-00-9",
+      "appearance": "Dark brown viscous liquid",
+      "applications": [
+        "Fragrances",
+        "Pharmaceuticals"
+      ]
+    },
+    {
+      "name": "Labdanum Absolute",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Cistus ladanifer",
+      "plantPart": "Gum (leaves & twigs)",
+      "extractionMethod": "Solvent extraction (concrete → absolute)",
+      "origin": "Imported",
+      "casNo": "8016-26-0",
+      "appearance": "Amber to dark brown viscous liquid",
+      "applications": [
+        "Perfumery",
+        "Fixative"
+      ]
+    },
+    {
+      "name": "Turpentine Oil",
+      "group": "Resin & balsam oils",
+      "botanicalName": "Pinus roxburghii",
+      "plantPart": "Oleoresin",
+      "extractionMethod": "Steam distillation",
+      "origin": "India",
+      "casNo": "8006-64-2",
+      "appearance": "Colourless liquid",
+      "applications": [
+        "Paints & solvents",
+        "Pharmaceuticals",
+        "Aroma chemicals"
+      ]
+    },
+    {
+      "name": "Menthol Crystals (L-Menthol)",
+      "group": "Aroma chemicals & isolates",
+      "popular": true,
+      "botanicalName": "Mentha arvensis",
+      "extractionMethod": "Crystallisation from mint oil",
+      "origin": "India",
+      "casNo": "2216-51-5",
+      "appearance": "Colourless needle-shaped crystals",
+      "applications": [
+        "Pharmaceuticals",
+        "Oral care",
+        "Confectionery",
+        "Tobacco flavours"
+      ]
+    },
+    {
+      "name": "L-Carvone",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Mentha spicata / Anethum graveolens",
+      "extractionMethod": "Fractional distillation of natural oil",
+      "origin": "India",
+      "casNo": "6485-40-1",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Oral care",
+        "Chewing gum",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Eucalyptol (1,8-Cineole)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Eucalyptus globulus",
+      "extractionMethod": "Fractional distillation of natural oil",
+      "origin": "India / imported",
+      "casNo": "470-82-6",
+      "appearance": "Colourless liquid",
+      "applications": [
+        "Pharmaceuticals",
+        "Oral care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Linalool (Natural)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Cinnamomum camphora / Coriandrum sativum",
+      "extractionMethod": "Fractional distillation of natural oil",
+      "origin": "India / imported",
+      "casNo": "78-70-6",
+      "appearance": "Colourless liquid",
+      "applications": [
+        "Fragrances",
+        "Flavours",
+        "Personal care"
+      ]
+    },
+    {
+      "name": "Citral (Natural)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Cymbopogon flexuosus / Litsea cubeba",
+      "extractionMethod": "Fractional distillation of natural oil",
+      "origin": "India / imported",
+      "casNo": "5392-40-5",
+      "appearance": "Pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Fragrances",
+        "Vitamin A & ionone synthesis"
+      ]
+    },
+    {
+      "name": "Anethole (Natural)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Illicium verum / Foeniculum vulgare",
+      "extractionMethod": "Fractional distillation of natural oil",
+      "origin": "Imported",
+      "casNo": "4180-23-8",
+      "appearance": "Colourless liquid; solidifies when cool",
+      "applications": [
+        "Liqueurs",
+        "Oral care",
+        "Confectionery"
+      ]
+    },
+    {
+      "name": "Thymol Crystals",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Trachyspermum ammi",
+      "extractionMethod": "Crystallisation from ajwain oil",
+      "origin": "India",
+      "casNo": "89-83-8",
+      "appearance": "Colourless to white crystals",
+      "applications": [
+        "Pharmaceuticals",
+        "Oral care",
+        "Antiseptics"
+      ]
+    },
+    {
+      "name": "Eugenol (Natural)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Syzygium aromaticum",
+      "extractionMethod": "Isolated from clove leaf oil",
+      "origin": "India / imported",
+      "casNo": "97-53-0",
+      "appearance": "Colourless to pale yellow liquid; darkens on exposure",
+      "applications": [
+        "Dental care",
+        "Pharmaceuticals",
+        "Fragrances"
+      ]
+    },
+    {
+      "name": "Geraniol (Natural)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Cymbopogon martini",
+      "extractionMethod": "Fractional distillation of palmarosa oil",
+      "origin": "India",
+      "casNo": "106-24-1",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Fragrances",
+        "Personal care",
+        "Flavours"
+      ]
+    },
+    {
+      "name": "Methyl Chavicol (Estragole)",
+      "group": "Aroma chemicals & isolates",
+      "botanicalName": "Ocimum basilicum",
+      "extractionMethod": "Fractional distillation of basil oil",
+      "origin": "India",
+      "casNo": "140-67-0",
+      "appearance": "Colourless to pale yellow liquid",
+      "applications": [
+        "Flavours",
+        "Anethole synthesis"
+      ]
+    }
+  ]
+}

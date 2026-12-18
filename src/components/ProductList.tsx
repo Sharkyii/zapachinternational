@@ -84,7 +84,7 @@ export default function ProductList({ products, category }: { products: Product[
       {popular.length > 0 && !query && group === 'all' && (
         <Reveal className="mt-10">
           <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brass-700">
-            <Star size={14} aria-hidden /> Most requested
+            <Star size={14} aria-hidden className="fill-clove-600 text-clove-600" /> Most requested
           </p>
           <ul className="mt-4 flex flex-wrap gap-2">
             {popular.map((p) => (

@@ -6,8 +6,11 @@ import NotFoundContent from '@/components/NotFoundContent'
 import PageHeader from '@/components/PageHeader'
 import ProductList from '@/components/ProductList'
 import CtaBand from '@/components/CtaBand'
+import CategoryVisual from '@/components/CategoryVisual'
+import Photo from '@/components/Photo'
 import WhatsAppIcon from '@/components/WhatsAppIcon'
 import { CATEGORIES, CategoryInfo, getCategory } from '@/config/categories'
+import { groupPhoto } from '@/config/groupPhotos'
 import { SITE, whatsappLink } from '@/config/site'
 import { fetchCategoryProducts } from '@/utils/googleSheets'
 import type { Product } from '@/types'
@@ -40,6 +43,8 @@ function CategoryView({ category, products }: { category: CategoryInfo; products
         breadcrumbs={[{ name: 'Products', href: '/products' }, { name: category.title }]}
         photo={category.photo}
       />
+
+      <GroupTiles category={category} products={products} />
 
       <section className="bg-paper pb-16 pt-6 md:pb-24">
         <div className="container-site">
@@ -97,6 +102,72 @@ function CategoryView({ category, products }: { category: CategoryInfo; products
 
       <CtaBand />
     </>
+  )
+}
+
+/** Photo tiles for the product groups of a category; selecting one scrolls to that group in the list below. */
+function GroupTiles({ category, products }: { category: CategoryInfo; products: Product[] }) {
+  const groups: { name: string; count: number }[] = []
+  products.forEach((p) => {
+    const name = p.group || 'Products'
+    const entry = groups.find((g) => g.name === name)
+    if (entry) entry.count += 1
+    else groups.push({ name, count: 1 })
+  })
+  if (groups.length < 2) return null
+
+  const jump = (name: string) => {
+    const target = document.querySelector(`section[aria-label="${CSS.escape(name)}"]`)
+    if (!target) return
+    // Leave room for the fixed site header and the sticky search bar
+    const top = target.getBoundingClientRect().top + window.scrollY - 200
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' })
+  }
+
+  return (
+    <section className="bg-paper pt-10 md:pt-14">
+      <div className="container-site">
+        <p className="eyebrow">In this range</p>
+        <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          {groups.map((g) => {
+            const photo = groupPhoto(g.name) ?? category.photo
+            return (
+              <li key={g.name}>
+                <button
+                  type="button"
+                  onClick={() => jump(g.name)}
+                  className="group relative block aspect-[4/3] w-full overflow-hidden rounded-sm text-left"
+                >
+                  {photo ? (
+                    <Photo
+                      name={photo}
+                      decorative
+                      sizes="(min-width: 1280px) 18vw, (min-width: 1024px) 23vw, (min-width: 640px) 31vw, 48vw"
+                      className="img-zoom h-full w-full"
+                    />
+                  ) : (
+                    <CategoryVisual slug={category.slug} hideLabel tile />
+                  )}
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 bg-gradient-to-t from-brand-950/90 via-brand-950/30 to-transparent"
+                  />
+                  <span className="absolute inset-x-0 bottom-0 p-3 md:p-4">
+                    <span className="block font-serif text-base font-semibold leading-tight text-white md:text-lg">
+                      {g.name}
+                    </span>
+                    <span className="mt-1 block text-[11px] uppercase tracking-[0.14em] text-white/75">
+                      {g.count} product{g.count === 1 ? '' : 's'}
+                    </span>
+                  </span>
+                </button>
+              </li>
+            )
+          })}
+        </ul>
+      </div>
+    </section>
   )
 }
 

@@ -110,7 +110,7 @@ export default function Products({ index, counts }: { index: ProductIndexEntry[]
             </Link>
           </Reveal>
           <Reveal variant="mask" className="overflow-hidden rounded-sm">
-            <Photo name="lab-flask" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[16/10] w-full" />
+            <Photo name="lab-glassware" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[16/10] w-full" />
           </Reveal>
         </div>
       </section>

@@ -46,7 +46,9 @@ export interface Lead {
   submittedAt: string
 }
 
-export type LeadResult = { ok: true; reference: string } | { ok: false; status: number; error: string }
+export type LeadResult =
+  | { ok: true; reference: string; /** false while e-mail (Brevo) is not set up */ confirmationSent: boolean }
+  | { ok: false; status: number; error: string }
 
 const EMAIL_RE = /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]{2,}$/
 
@@ -115,7 +117,7 @@ export function buildLead(body: any): { lead?: Lead; error?: string } {
 
 export async function processLead(body: any): Promise<LeadResult> {
   // Honeypot: bots fill every field. Pretend success and do nothing.
-  if (body?.website) return { ok: true, reference: 'ZI-RECEIVED' }
+  if (body?.website) return { ok: true, reference: 'ZI-RECEIVED', confirmationSent: true }
 
   const { lead, error } = buildLead(body)
   if (!lead) return { ok: false, status: 400, error: error || 'Invalid submission' }
@@ -123,12 +125,15 @@ export async function processLead(body: any): Promise<LeadResult> {
   const [saved, notified] = await Promise.all([saveToGoogleSheet(lead), sendInternalNotification(lead)])
 
   if (!saved && !notified) {
-    console.error('Lead could not be stored or delivered:', lead.reference)
-    return { ok: false, status: 502, error: 'our enquiry system is temporarily unavailable' }
+    // Neither the sheet nor e-mail is set up (or both failed). Keep the full lead in the
+    // Worker logs (Cloudflare dashboard → Workers → zapachinternational → Logs) so it can be
+    // recovered, and tell the visitor to use phone, e-mail or WhatsApp instead.
+    console.error('LEAD NOT DELIVERED (configure BREVO_API_KEY or the Google Sheet):', JSON.stringify(lead))
+    return { ok: false, status: 503, error: 'online enquiries are temporarily unavailable' }
   }
 
-  await sendCustomerConfirmation(lead)
-  return { ok: true, reference: lead.reference }
+  const confirmationSent = await sendCustomerConfirmation(lead)
+  return { ok: true, reference: lead.reference, confirmationSent }
 }
 
 // ---------------------------------------------------------------------------
@@ -178,13 +183,13 @@ async function sendEmail(payload: Record<string, unknown>): Promise<boolean> {
 
 const row = (label: string, value: string) =>
   value
-    ? `<tr><td style="padding:8px 12px;border-bottom:1px solid #e1e4df;color:#6a746f;font-size:13px;width:38%;vertical-align:top">${esc(label)}</td><td style="padding:8px 12px;border-bottom:1px solid #e1e4df;color:#1b2420;font-size:14px">${esc(value)}</td></tr>`
+    ? `<tr><td style="padding:8px 12px;border-bottom:1px solid #e7e1d7;color:#6f675d;font-size:13px;width:38%;vertical-align:top">${esc(label)}</td><td style="padding:8px 12px;border-bottom:1px solid #e7e1d7;color:#1f1c19;font-size:14px">${esc(value)}</td></tr>`
     : ''
 
 function emailShell(title: string, body: string) {
-  return `<!DOCTYPE html><html><body style="margin:0;background:#f8f7f3;font-family:Arial,Helvetica,sans-serif;color:#1b2420">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f8f7f3;padding:24px 0"><tr><td align="center">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border:1px solid #e1e4df">
+  return `<!DOCTYPE html><html><body style="margin:0;background:#f8f5ef;font-family:Arial,Helvetica,sans-serif;color:#1f1c19">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f8f5ef;padding:24px 0"><tr><td align="center">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border:1px solid #e7e1d7">
 <tr><td style="background:#1d1a17;padding:22px 28px;border-bottom:3px solid #b8955e">
 <div style="font-family:Georgia,serif;font-size:18px;letter-spacing:3px;color:#ffffff">ZAPACH INTERNATIONAL</div>
 <div style="font-size:11px;letter-spacing:2px;color:#dcc69c;margin-top:4px">ESSENTIAL OILS · OLEORESINS · AROMA INGREDIENTS</div>
@@ -193,10 +198,10 @@ function emailShell(title: string, body: string) {
 <h1 style="font-family:Georgia,serif;font-size:20px;font-weight:normal;margin:0 0 16px">${esc(title)}</h1>
 ${body}
 </td></tr>
-<tr><td style="background:#f2f6f3;padding:18px 28px;font-size:12px;color:#47524d;line-height:1.6">
+<tr><td style="background:#f7f3ec;padding:18px 28px;font-size:12px;color:#4f4942;line-height:1.6">
 ${esc(SITE.name)} · ${esc(SITE.address.line1)}, ${esc(SITE.address.line2)}, ${esc(SITE.address.region)}, ${esc(SITE.address.country)}<br>
 Tel: ${esc(SITE.phones.map((p) => p.display).join(' / '))} · Email: ${esc(SITE.email)}<br>
-<a href="${SITE.url}" style="color:#18513d">${SITE.url.replace('https://', '')}</a>
+<a href="${SITE.url}" style="color:#7d5f2e">${SITE.url.replace('https://', '')}</a>
 </td></tr>
 </table></td></tr></table></body></html>`
 }
@@ -206,7 +211,7 @@ function sendInternalNotification(lead: Lead) {
   const quantity = lead.quantity ? `${lead.quantity} ${lead.unit}` : ''
   const html = emailShell(
     `${KIND_LABELS[lead.kind]} — ${lead.reference}`,
-    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border-top:1px solid #e1e4df">
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border-top:1px solid #e7e1d7">
 ${row('Reference', lead.reference)}
 ${row('Request type', KIND_LABELS[lead.kind])}
 ${row('Name', lead.fullName)}
@@ -222,7 +227,7 @@ ${row('Message', lead.message)}
 ${row('Source', lead.source)}
 ${row('Received', new Date(lead.submittedAt).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST')}
 </table>
-<p style="font-size:13px;color:#47524d;margin-top:20px">Reply to this email to respond to the buyer directly.</p>`,
+<p style="font-size:13px;color:#4f4942;margin-top:20px">Reply to this email to respond to the buyer directly.</p>`,
   )
   return sendEmail({
     sender: { name: `${SITE.name} Website`, email: senderEmail },
@@ -240,7 +245,7 @@ function sendCustomerConfirmation(lead: Lead) {
     'Thank you for your enquiry',
     `<p style="font-size:14px;line-height:1.7;margin:0 0 14px">Dear ${esc(oneLine(lead.fullName, 60))},</p>
 <p style="font-size:14px;line-height:1.7;margin:0 0 18px">We acknowledge receipt of your ${esc(KIND_LABELS[lead.kind].toLowerCase())}. Our team will review your requirements and respond within one to two working days.</p>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border-top:1px solid #e1e4df">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border-top:1px solid #e7e1d7">
 ${row('Reference', lead.reference)}
 ${row('Request type', KIND_LABELS[lead.kind])}
 ${row('Product', oneLine(lead.product, 120))}

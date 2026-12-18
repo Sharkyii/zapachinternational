@@ -9,7 +9,8 @@ import CountUp from '@/components/CountUp'
 import HeroSlides, { type HeroSlide } from '@/components/HeroSlides'
 import Photo from '@/components/Photo'
 import Reveal from '@/components/Reveal'
-import { CATEGORIES } from '@/config/categories'
+import { CATEGORIES, type CategorySlug } from '@/config/categories'
+import type { PhotoName } from '@/config/photos'
 import { SITE, yearsInBusiness } from '@/config/site'
 import { catalogueProducts } from '@/lib/catalogue'
 
@@ -17,6 +18,16 @@ const SLIDES: HeroSlide[] = [
   { photo: 'spices-dark', label: 'Spice oleoresins & powders' },
   { photo: 'oil-vials', label: 'Essential oils' },
   { photo: 'process-plant', label: 'Controlled processing' },
+  { photo: 'roses', label: 'Flavours & fragrances' },
+]
+
+const INDUSTRIES: { title: string; photo: PhotoName; category: CategorySlug }[] = [
+  { title: 'Food & seasonings', photo: 'indian-cuisine', category: 'oleoresins' },
+  { title: 'Beverages & confectionery', photo: 'iced-tea', category: 'flavours' },
+  { title: 'Fragrance & incense', photo: 'aromatherapy', category: 'fragrances' },
+  { title: 'Cosmetics & personal care', photo: 'soap-bars', category: 'carrier-oils' },
+  { title: 'Pharmaceutical & nutraceutical', photo: 'tablets', category: 'natural-powders' },
+  { title: 'Aromatherapy & wellness', photo: 'massage-oil', category: 'essential-oils' },
 ]
 
 const PROCESS = [
@@ -175,6 +186,45 @@ export default function Home({ counts }: { counts: Record<string, number> }) {
           <Reveal variant="mask" className="overflow-hidden rounded-sm">
             <Photo name="oil-dropper" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full" />
           </Reveal>
+        </div>
+      </section>
+
+      {/* Industries */}
+      <section className="section bg-paper">
+        <div className="container-site">
+          <Reveal className="max-w-2xl">
+            <p className="eyebrow">Industries served</p>
+            <h2 className="section-heading">Ingredients for six industries</h2>
+          </Reveal>
+          <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+            {INDUSTRIES.map((ind, i) => (
+              <Reveal as="li" key={ind.title} delay={(i % 3) * 80}>
+                <Link
+                  href={`/categories/${ind.category}`}
+                  className="group relative block aspect-[4/5] overflow-hidden rounded-sm sm:aspect-[4/3]"
+                >
+                  <Photo
+                    name={ind.photo}
+                    decorative
+                    sizes="(min-width: 1024px) 30vw, 48vw"
+                    className="img-zoom h-full w-full"
+                  />
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 bg-gradient-to-t from-brand-950/90 via-brand-950/25 to-transparent"
+                  />
+                  <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 md:p-6">
+                    <span className="font-serif text-lg leading-tight text-white md:text-2xl">{ind.title}</span>
+                    <ArrowRight
+                      size={18}
+                      className="mb-1 shrink-0 text-white/80 transition-transform group-hover:translate-x-1"
+                      aria-hidden
+                    />
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </section>
 

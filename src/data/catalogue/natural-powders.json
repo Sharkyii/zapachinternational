@@ -1,1 +1,780 @@
-{"category":"natural-powders","products":[]}
+{
+  "category": "natural-powders",
+  "products": [
+    {
+      "name": "Turmeric Powder",
+      "group": "Spice powders",
+      "popular": true,
+      "botanicalName": "Curcuma longa",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Bright yellow fine powder",
+      "standardisation": "Curcumin 2–5%",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Curry and spice blends",
+        "Natural colour",
+        "Ready meals"
+      ]
+    },
+    {
+      "name": "Red Chilli Powder",
+      "group": "Spice powders",
+      "popular": true,
+      "botanicalName": "Capsicum annuum",
+      "plantPart": "Dried fruits",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Red to dark red powder",
+      "standardisation": "Graded by colour (ASTA) and pungency (SHU)",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Spice blends",
+        "Sauces",
+        "Snack seasonings"
+      ]
+    },
+    {
+      "name": "Kashmiri Chilli Powder",
+      "group": "Spice powders",
+      "botanicalName": "Capsicum annuum",
+      "plantPart": "Dried fruits",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Deep red powder, mild heat",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Natural red colour in curries",
+        "Tandoori marinades",
+        "Spice blends"
+      ]
+    },
+    {
+      "name": "Coriander Powder",
+      "group": "Spice powders",
+      "popular": true,
+      "botanicalName": "Coriandrum sativum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light brown to greenish-brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Curry blends",
+        "Meat seasonings",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Cumin Powder",
+      "group": "Spice powders",
+      "popular": true,
+      "botanicalName": "Cuminum cyminum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Curry and spice blends",
+        "Snack seasonings",
+        "Soups"
+      ]
+    },
+    {
+      "name": "Black Pepper Powder",
+      "group": "Spice powders",
+      "popular": true,
+      "botanicalName": "Piper nigrum",
+      "plantPart": "Dried fruits (berries)",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Grey-black powder",
+      "mesh": "30–60 mesh",
+      "applications": [
+        "Table seasoning",
+        "Meat products",
+        "Snack seasonings"
+      ]
+    },
+    {
+      "name": "Ginger Powder",
+      "group": "Spice powders",
+      "botanicalName": "Zingiber officinale",
+      "plantPart": "Dried rhizomes",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Pale yellow to light brown powder",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Bakery",
+        "Tea and beverage premixes",
+        "Spice blends"
+      ]
+    },
+    {
+      "name": "Garlic Powder",
+      "group": "Spice powders",
+      "botanicalName": "Allium sativum",
+      "plantPart": "Bulbs (cloves)",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Off-white to cream powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Seasonings and rubs",
+        "Sauces",
+        "Snacks"
+      ]
+    },
+    {
+      "name": "Onion Powder",
+      "group": "Spice powders",
+      "botanicalName": "Allium cepa",
+      "plantPart": "Bulbs",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Off-white to light cream powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Seasonings",
+        "Soups and sauces",
+        "Snacks"
+      ]
+    },
+    {
+      "name": "Fennel Powder",
+      "group": "Spice powders",
+      "botanicalName": "Foeniculum vulgare",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Greenish-brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Spice blends",
+        "Bakery",
+        "Mouth fresheners"
+      ]
+    },
+    {
+      "name": "Fenugreek Powder",
+      "group": "Spice powders",
+      "botanicalName": "Trigonella foenum-graecum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Yellowish-brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Curry blends",
+        "Pickles",
+        "Nutraceuticals"
+      ]
+    },
+    {
+      "name": "Mustard Powder",
+      "group": "Spice powders",
+      "botanicalName": "Brassica juncea",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Yellow to brownish-yellow powder",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Pickles",
+        "Mustard sauces",
+        "Dressings"
+      ]
+    },
+    {
+      "name": "Ajwain Powder",
+      "group": "Spice powders",
+      "botanicalName": "Trachyspermum ammi",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Greyish-brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Snack seasonings",
+        "Savoury bakery",
+        "Ayurvedic blends"
+      ]
+    },
+    {
+      "name": "Cardamom Powder",
+      "group": "Spice powders",
+      "botanicalName": "Elettaria cardamomum",
+      "plantPart": "Seeds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Greyish-brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Desserts and sweets",
+        "Tea premixes",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Cinnamon Powder",
+      "group": "Spice powders",
+      "botanicalName": "Cinnamomum verum",
+      "plantPart": "Bark",
+      "extractionMethod": "Cleaned, dried and ground",
+      "appearance": "Light to reddish-brown powder",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Bakery",
+        "Beverages",
+        "Spice blends"
+      ]
+    },
+    {
+      "name": "Clove Powder",
+      "group": "Spice powders",
+      "botanicalName": "Syzygium aromaticum",
+      "plantPart": "Flower buds",
+      "extractionMethod": "Cleaned, dried and ground",
+      "appearance": "Dark brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Spice blends",
+        "Bakery",
+        "Meat seasonings"
+      ]
+    },
+    {
+      "name": "Amchur (Dry Mango) Powder",
+      "group": "Spice powders",
+      "botanicalName": "Mangifera indica",
+      "plantPart": "Unripe fruit slices",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light beige to brown powder",
+      "mesh": "40–60 mesh",
+      "applications": [
+        "Chaat and spice blends",
+        "Chutneys",
+        "Snack seasonings"
+      ]
+    },
+    {
+      "name": "Ashwagandha Root Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "popular": true,
+      "botanicalName": "Withania somnifera",
+      "plantPart": "Roots",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light brown to beige powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Dietary supplements",
+        "Herbal teas"
+      ]
+    },
+    {
+      "name": "Moringa Leaf Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "popular": true,
+      "botanicalName": "Moringa oleifera",
+      "plantPart": "Leaves",
+      "extractionMethod": "Shade-dried and ground",
+      "origin": "India",
+      "appearance": "Bright to dark green powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Dietary supplements",
+        "Functional foods",
+        "Smoothie blends"
+      ]
+    },
+    {
+      "name": "Amla Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "popular": true,
+      "botanicalName": "Phyllanthus emblica (syn. Emblica officinalis)",
+      "plantPart": "Fruits",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Hair care",
+        "Dietary supplements"
+      ]
+    },
+    {
+      "name": "Neem Leaf Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Azadirachta indica",
+      "plantPart": "Leaves",
+      "extractionMethod": "Shade-dried and ground",
+      "origin": "India",
+      "appearance": "Green to greenish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Skin care",
+        "Ayurvedic formulations",
+        "Herbal supplements"
+      ]
+    },
+    {
+      "name": "Tulsi (Holy Basil) Leaf Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Ocimum tenuiflorum (syn. Ocimum sanctum)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Shade-dried and ground",
+      "origin": "India",
+      "appearance": "Green powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Herbal teas",
+        "Ayurvedic formulations",
+        "Dietary supplements"
+      ]
+    },
+    {
+      "name": "Brahmi Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Bacopa monnieri",
+      "plantPart": "Whole plant",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Green to greenish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Hair oils and care",
+        "Dietary supplements"
+      ]
+    },
+    {
+      "name": "Shatavari Root Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Asparagus racemosus",
+      "plantPart": "Roots",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Off-white to light cream powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Women's health supplements"
+      ]
+    },
+    {
+      "name": "Triphala Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Phyllanthus emblica, Terminalia chebula, Terminalia bellirica",
+      "plantPart": "Fruits (equal-part blend)",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Digestive supplements"
+      ]
+    },
+    {
+      "name": "Haritaki Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Terminalia chebula",
+      "plantPart": "Fruits",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Digestive supplements"
+      ]
+    },
+    {
+      "name": "Giloy (Guduchi) Stem Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Tinospora cordifolia",
+      "plantPart": "Stems",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Immunity supplements"
+      ]
+    },
+    {
+      "name": "Senna Leaf Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Senna alexandrina (syn. Cassia angustifolia)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Yellowish-green powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Herbal laxative formulations",
+        "Herbal teas"
+      ]
+    },
+    {
+      "name": "Arjuna Bark Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Terminalia arjuna",
+      "plantPart": "Bark",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Reddish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Ayurvedic formulations",
+        "Heart-health supplements"
+      ]
+    },
+    {
+      "name": "Licorice (Mulethi) Root Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "botanicalName": "Glycyrrhiza glabra",
+      "plantPart": "Roots",
+      "extractionMethod": "Cleaned, dried and ground",
+      "appearance": "Yellowish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Herbal teas",
+        "Ayurvedic formulations",
+        "Confectionery"
+      ]
+    },
+    {
+      "name": "Psyllium Husk Powder",
+      "group": "Herbal & Ayurvedic powders",
+      "popular": true,
+      "botanicalName": "Plantago ovata",
+      "plantPart": "Seed husk",
+      "extractionMethod": "Cleaned, dehusked and milled",
+      "origin": "India",
+      "appearance": "Off-white to light cream powder",
+      "standardisation": "Purity 85–99%",
+      "mesh": "40–100 mesh",
+      "applications": [
+        "Dietary fibre supplements",
+        "Bakery and gluten-free foods",
+        "Pharmaceutical laxatives"
+      ]
+    },
+    {
+      "name": "Henna Powder",
+      "group": "Cosmetic & hair powders",
+      "popular": true,
+      "botanicalName": "Lawsonia inermis",
+      "plantPart": "Leaves",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Green to khaki-green fine powder",
+      "standardisation": "Graded by lawsone (dye) content",
+      "mesh": "80–200 mesh",
+      "applications": [
+        "Hair colour",
+        "Body art (mehndi)",
+        "Hair conditioning packs"
+      ]
+    },
+    {
+      "name": "Indigo Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Indigofera tinctoria",
+      "plantPart": "Leaves",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Blue-green to dark blue powder",
+      "mesh": "80–150 mesh",
+      "applications": [
+        "Natural hair colour (with henna)",
+        "Natural dyeing"
+      ]
+    },
+    {
+      "name": "Cassia Obovata (Neutral Henna) Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Senna italica (syn. Cassia obovata)",
+      "plantPart": "Leaves",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Yellowish-green powder",
+      "mesh": "80–150 mesh",
+      "applications": [
+        "Hair conditioning",
+        "Colour-free hair treatments"
+      ]
+    },
+    {
+      "name": "Shikakai Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Senegalia rugata (syn. Acacia concinna)",
+      "plantPart": "Pods",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Herbal shampoos",
+        "Hair cleansing powders"
+      ]
+    },
+    {
+      "name": "Reetha (Soapnut) Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Sapindus mukorossi",
+      "plantPart": "Fruit shells",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Light to golden-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Herbal shampoos",
+        "Natural detergents",
+        "Hair care"
+      ]
+    },
+    {
+      "name": "Bhringraj Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Eclipta prostrata (syn. Eclipta alba)",
+      "plantPart": "Whole plant",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Dark green to greenish-black powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Hair oils and packs",
+        "Ayurvedic formulations"
+      ]
+    },
+    {
+      "name": "Hibiscus Flower Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Hibiscus rosa-sinensis",
+      "plantPart": "Flowers",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Red to maroon powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Hair packs",
+        "Herbal cosmetics",
+        "Natural colour"
+      ]
+    },
+    {
+      "name": "Rose Petal Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Rosa × damascena",
+      "plantPart": "Petals",
+      "extractionMethod": "Shade-dried and ground",
+      "origin": "India",
+      "appearance": "Pink to light reddish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Face packs",
+        "Herbal cosmetics",
+        "Bath products"
+      ]
+    },
+    {
+      "name": "Orange Peel Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Citrus sinensis",
+      "plantPart": "Peel",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Orange to light brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Face packs and scrubs",
+        "Herbal cosmetics"
+      ]
+    },
+    {
+      "name": "Lemon Peel Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Citrus limon",
+      "plantPart": "Peel",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Pale yellow powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Face packs",
+        "Herbal cosmetics",
+        "Bakery flavouring"
+      ]
+    },
+    {
+      "name": "Kasturi Manjal (Wild Turmeric) Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Curcuma aromatica",
+      "plantPart": "Rhizomes",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Cream to pale yellow powder",
+      "mesh": "80–120 mesh",
+      "applications": [
+        "Face packs",
+        "Herbal skin care"
+      ]
+    },
+    {
+      "name": "Manjistha Root Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Rubia cordifolia",
+      "plantPart": "Roots",
+      "extractionMethod": "Cleaned, dried and ground",
+      "origin": "India",
+      "appearance": "Reddish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Skin care formulations",
+        "Ayurvedic formulations",
+        "Natural dyeing"
+      ]
+    },
+    {
+      "name": "Multani Mitti (Fuller's Earth)",
+      "group": "Cosmetic & hair powders",
+      "extractionMethod": "Sun-dried and pulverised",
+      "origin": "India",
+      "appearance": "Cream to light brown fine clay powder",
+      "mesh": "100–200 mesh",
+      "applications": [
+        "Face packs and masks",
+        "Oil-control skin care"
+      ]
+    },
+    {
+      "name": "Aloe Vera Powder",
+      "group": "Cosmetic & hair powders",
+      "botanicalName": "Aloe barbadensis Miller",
+      "plantPart": "Leaf gel",
+      "extractionMethod": "Spray-dried or freeze-dried leaf gel",
+      "origin": "India",
+      "appearance": "Off-white to light beige powder",
+      "mesh": "80–100 mesh",
+      "applications": [
+        "Skin and hair care",
+        "Beverages",
+        "Dietary supplements"
+      ]
+    },
+    {
+      "name": "Beetroot Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Beta vulgaris",
+      "plantPart": "Roots",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Dark red to purple powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Natural colour",
+        "Beverages and smoothies",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Tomato Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Solanum lycopersicum",
+      "plantPart": "Fruits",
+      "extractionMethod": "Spray-dried or dehydrated and milled",
+      "origin": "India",
+      "appearance": "Orange-red to red powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Soups and sauces",
+        "Snack seasonings",
+        "Instant foods"
+      ]
+    },
+    {
+      "name": "Spinach Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Spinacia oleracea",
+      "plantPart": "Leaves",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Dark green powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Pasta and noodles",
+        "Soups",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Carrot Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Daucus carota subsp. sativus",
+      "plantPart": "Roots",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Orange powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Soups",
+        "Baby foods",
+        "Bakery"
+      ]
+    },
+    {
+      "name": "Bitter Gourd (Karela) Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Momordica charantia",
+      "plantPart": "Fruits",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Greenish-brown powder",
+      "mesh": "60–100 mesh",
+      "applications": [
+        "Dietary supplements",
+        "Herbal formulations"
+      ]
+    },
+    {
+      "name": "Mint Leaf Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Mentha spicata",
+      "plantPart": "Leaves",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Green powder",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Chutneys and seasonings",
+        "Beverages",
+        "Snacks"
+      ]
+    },
+    {
+      "name": "Curry Leaf Powder",
+      "group": "Dehydrated vegetable powders",
+      "botanicalName": "Murraya koenigii",
+      "plantPart": "Leaves",
+      "extractionMethod": "Dehydrated and milled",
+      "origin": "India",
+      "appearance": "Green to dark green powder",
+      "mesh": "40–80 mesh",
+      "applications": [
+        "Spice blends",
+        "Snack seasonings",
+        "Hair care"
+      ]
+    }
+  ]
+}

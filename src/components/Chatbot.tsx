@@ -1,12 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { CheckCircle2, FileText, MessageSquare, MessageSquareText, Package, RotateCcw, Send, X } from 'lucide-react'
 import { clsx } from 'clsx'
-import { SITE } from '@/config/site'
+import Link from 'next/link'
+import { SITE, whatsappLink } from '@/config/site'
 
 interface Message {
   role: 'user' | 'assistant'
   content: string
-  isComplete?: boolean
+  /** Set when the assistant has passed the visitor's details to the sales team */
+  status?: 'saved' | 'not-saved'
+  reference?: string
 }
 
 const GREETING: Message = {
@@ -70,19 +73,34 @@ export default function Chatbot() {
         body: JSON.stringify({ message: text, history }),
       })
       const data = await response.json().catch(() => ({}))
-      if (!response.ok) throw new Error(data.message || 'Request failed')
+      if (!response.ok || !data.reply) {
+        throw new Error(
+          response.status === 429
+            ? 'The assistant is busy at the moment. Please try again in a minute.'
+            : 'The assistant is not available at the moment.',
+        )
+      }
 
-      setMessages((prev) => [
-        ...prev,
-        { role: 'assistant', content: data.reply, isComplete: data.event?.type === 'DATA_SAVED' },
-      ])
-    } catch {
+      const eventType = data.event?.type
       setMessages((prev) => [
         ...prev,
         {
           role: 'assistant',
-          content:
-            'We are unable to respond at the moment. Please use the Request a Quote page or the Contact Us page.',
+          content: data.reply,
+          status: eventType === 'DATA_SAVED' ? 'saved' : eventType === 'DATA_NOT_SAVED' ? 'not-saved' : undefined,
+          reference: data.event?.reference,
+        },
+      ])
+    } catch (err) {
+      const reason =
+        err instanceof Error && err.message.startsWith('The assistant')
+          ? err.message
+          : 'We are unable to respond at the moment.'
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: 'assistant',
+          content: `${reason} You can send your requirement on the Request a Quote page (/request-quote), email ${SITE.email} or call ${SITE.phones[0].display}.`,
         },
       ])
     } finally {
@@ -107,7 +125,7 @@ export default function Chatbot() {
               <div className="leading-tight">
                 <p className="font-serif text-[15px] font-semibold tracking-wide">Enquiry Assistant</p>
                 <p className="mt-0.5 flex items-center gap-1.5 text-[11px] text-brass-300">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brass-500" aria-hidden />
                   {SITE.shortName} · Sales Desk
                 </p>
               </div>
@@ -147,10 +165,28 @@ export default function Chatbot() {
                       : 'rounded-bl-sm border border-line bg-white text-ink',
                   )}
                 >
-                  {m.content}
-                  {m.isComplete && (
-                    <p className="mt-3 flex items-center gap-2 border-t border-line pt-2 text-xs font-semibold text-brand-700">
-                      <CheckCircle2 size={14} aria-hidden /> Enquiry recorded
+                  <Linkified text={m.content} />
+                  {m.status === 'saved' && (
+                    <p className="mt-3 flex items-center gap-2 border-t border-line pt-2 text-xs font-semibold text-brass-700">
+                      <CheckCircle2 size={14} aria-hidden /> Enquiry recorded{m.reference ? ` · ${m.reference}` : ''}
+                    </p>
+                  )}
+                  {m.status === 'not-saved' && (
+                    <p className="mt-3 border-t border-line pt-2 text-xs text-clove-700">
+                      We could not record this enquiry automatically. Please email it to{' '}
+                      <a href={`mailto:${SITE.email}`} className="font-semibold underline">
+                        {SITE.email}
+                      </a>{' '}
+                      or send it on{' '}
+                      <a
+                        href={whatsappLink()}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold underline"
+                      >
+                        WhatsApp
+                      </a>
+                      .
                     </p>
                   )}
                 </div>
@@ -203,7 +239,7 @@ export default function Chatbot() {
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Ask about products, quotes or samples…"
                 aria-label="Message"
-                className="w-full bg-transparent py-1.5 text-[14px] text-ink placeholder:text-ink-muted focus:outline-none"
+                className="w-full bg-transparent py-1.5 text-base text-ink placeholder:text-ink-muted focus:outline-none sm:text-[14px]"
               />
               <button
                 type="submit"
@@ -234,6 +270,36 @@ export default function Chatbot() {
           <span className="hidden sm:inline">Enquiry Assistant</span>
         </button>
       )}
+    </>
+  )
+}
+
+/** Turns site paths (/request-quote) and e-mail addresses in a reply into links. */
+function Linkified({ text }: { text: string }) {
+  const parts = text.split(/((?:^|(?<=[\s(]))\/[a-z0-9-]+(?:\/[a-z0-9-]+)*|[\w.+-]+@[\w-]+\.[\w.-]+\w)/gi)
+  return (
+    <>
+      {parts.map((part, i) => {
+        if (/^\/[a-z0-9-]/i.test(part)) {
+          return (
+            <Link key={i} href={part} className="font-medium underline decoration-brass-500 underline-offset-2">
+              {part}
+            </Link>
+          )
+        }
+        if (/^[\w.+-]+@[\w-]+\.[\w.-]+$/.test(part)) {
+          return (
+            <a
+              key={i}
+              href={`mailto:${part}`}
+              className="font-medium underline decoration-brass-500 underline-offset-2"
+            >
+              {part}
+            </a>
+          )
+        }
+        return part
+      })}
     </>
   )
 }

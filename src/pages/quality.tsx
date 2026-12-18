@@ -112,7 +112,7 @@ export default function Quality() {
             </div>
           </Reveal>
           <Reveal delay={240} className="card overflow-hidden">
-            <CardPhoto name="oil-vials" />
+            <CardPhoto name="steel-tanks" />
             <div className="p-7">
               <Warehouse size={26} strokeWidth={1.5} className="text-brass-600" aria-hidden />
               <h3 className="mt-4 text-xl">Storage &amp; handling</h3>

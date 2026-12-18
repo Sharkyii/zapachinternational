@@ -18,7 +18,7 @@ export interface CategoryInfo {
 export const CATEGORIES: CategoryInfo[] = [
   {
     slug: 'essential-oils',
-    photo: 'dropper-eucalyptus',
+    photo: 'oil-dropper',
     title: 'Essential Oils',
     sheet: 'Essential_Oils',
     summary: 'Natural aromatic oils for fragrance, flavour, cosmetic and aromatherapy use.',
@@ -33,7 +33,7 @@ export const CATEGORIES: CategoryInfo[] = [
   },
   {
     slug: 'oleoresins',
-    photo: 'spice-spoons',
+    photo: 'red-chillies',
     title: 'Oleoresins',
     sheet: 'Oleoresins',
     summary: 'Concentrated spice extracts delivering consistent aroma, pungency and colour.',
@@ -48,7 +48,7 @@ export const CATEGORIES: CategoryInfo[] = [
   },
   {
     slug: 'flavours',
-    photo: 'citrus',
+    photo: 'fruit-flatlay',
     title: 'Flavours',
     sheet: 'Flavours',
     summary: 'Flavour preparations for food, beverage, bakery and confectionery manufacturers.',
@@ -58,7 +58,7 @@ export const CATEGORIES: CategoryInfo[] = [
   },
   {
     slug: 'fragrances',
-    photo: 'lavender-field',
+    photo: 'roses',
     title: 'Fragrances',
     sheet: 'Fragrances',
     summary: 'Fragrance compounds for personal care, household, air care and incense products.',
@@ -73,7 +73,7 @@ export const CATEGORIES: CategoryInfo[] = [
   },
   {
     slug: 'carrier-oils',
-    photo: 'olive-oil',
+    photo: 'coconut',
     title: 'Carrier Oils',
     sheet: 'Carrier_Oils',
     summary: 'Base oils for dilution of essential oils and personal-care formulations.',
